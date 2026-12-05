@@ -1,0 +1,40 @@
+name: Build Tamkeen v1.5.1 for GitHub Pages
+on:
+  push:
+    branches: [v1.5.1-import]
+    paths: [.github/workflows/build-pages.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.ref == 'refs/heads/v1.5.1-import'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Verify version and build
+        run: |
+          set -eu
+          node -e "if(require('./package.json').version !== '1.5.1') process.exit(1)"
+          npm ci --no-audit --no-fund
+          CI=false PUBLIC_URL=/Tamkeen npm run build
+          test -s build/index.html
+          grep -q '/Tamkeen/static/js/' build/index.html
+          touch build/.nojekyll
+          printf '{"version":"1.5.1","source":"%s"}\n' "$GITHUB_SHA" > build/release.json
+      - name: Store static output in isolated site branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git worktree add --detach "$RUNNER_TEMP/tamkeen-site" origin/v1.5.1-site
+          git -C "$RUNNER_TEMP/tamkeen-site" rm -r --ignore-unmatch .
+          cp -a build/. "$RUNNER_TEMP/tamkeen-site/"
+          git -C "$RUNNER_TEMP/tamkeen-site" add --all
+          git -C "$RUNNER_TEMP/tamkeen-site" commit -m 'Build Tamkeen v1.5.1 for GitHub Pages'
+          git -C "$RUNNER_TEMP/tamkeen-site" push origin HEAD:refs/heads/v1.5.1-site
