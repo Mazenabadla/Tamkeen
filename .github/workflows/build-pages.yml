@@ -21,7 +21,7 @@ jobs:
         run: |
           set -eu
           node -e "if(require('./package.json').version !== '1.5.1') process.exit(1)"
-          npm ci --no-audit --no-fund
+          npm install --no-audit --no-fund
           CI=false PUBLIC_URL=/Tamkeen npm run build
           test -s build/index.html
           grep -q '/Tamkeen/static/js/' build/index.html
