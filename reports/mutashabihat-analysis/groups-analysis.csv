@@ -1,0 +1,1349 @@
+﻿id,juz,source,matches,category,eligibility,best_shared_phrase,phrase_length,phrase_frequency,rare_shared_words,shared_words_count,jaccard,invalid_references
+1-0,1,"البقرة 2","الأنفال 2، النمل 2، لقمان 3",weak,not_recommended_by_automatic_filter,"هدي",1,0,"",1,0.111,false
+1-1,1,"البقرة 4","لقمان 4",strong_candidate,recommended_candidate,"هم يوقنون",2,3,"",2,0.111,false
+1-2,1,"البقرة 5","يس 9",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+1-3,1,"البقرة 15","البقرة 174",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.065,false
+1-4,1,"البقرة 23","البقرة 278",needs_review,manual_review,"ان كنتم",2,81,"",4,0.148,false
+1-5,1,"البقرة 26","الرعد 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-6,1,"البقرة 33","الأعراف 10، الحجر 30، الإسراء 60، الكهف 49، طه 115، ص 73",weak,not_recommended_by_automatic_filter,"لكم",1,0,"",2,0.069,false
+1-7,1,"البقرة 34","الأعراف 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-8,1,"البقرة 37","طه 122",strong_candidate,recommended_candidate,"فتاب عليه",2,2,"فتاب",3,0.214,false
+1-9,1,"البقرة 46، البقرة 47","البقرة 121، البقرة 122",strong_candidate,recommended_candidate,"يبني اسرءيل اذكروا نعمتي التي انعمت عليكم واني فضلتكم علي العلمين",11,2,"فضلتكم، نعمتي، انعمت، اذكروا",12,0.375,false
+1-10,1,"البقرة 48","الأعراف 140، إبراهيم 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-11,1,"البقرة 53","المائدة 19، الصف 4",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",1,0.033,false
+1-12,1,"البقرة 56","الأعراف 159",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-13,1,"البقرة 57","الأعراف 160",strong_candidate,recommended_candidate,"المن والسلوي كلوا من طيبت ما رزقنكم وما ظلمونا ولكن كانوا انفسهم يظلمون",13,2,"وظللنا، ظلمونا، المن، والسلوي، طيبت، رزقنكم",15,0.349,false
+1-14,1,"البقرة 58","الأعراف 161",strong_candidate,recommended_candidate,"منها حيث شئتم",3,2,"حطة، نغفر، وادخلوا، شئتم، الباب، وقولوا، القرية",14,0.538,false
+1-15,1,"البقرة 59","الأعراف 159",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-16,1,"البقرة 60","آل عمران 111",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-17,1,"البقرة 61","المائدة 68، الحج 16",weak,not_recommended_by_automatic_filter,"علي",1,0,"",4,0.052,false
+1-18,1,"البقرة 76","هود 4، النحل 22، يس 75، التغابن 3",weak,not_recommended_by_automatic_filter,"الي",1,0,"",2,0.074,false
+1-19,1,"البقرة 79","آل عمران 23",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",4,0.111,false
+1-20,1,"البقرة 82","النساء 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-21,1,"البقرة 88","البقرة 100",weak,not_recommended_by_automatic_filter,"بل",1,0,"",2,0.111,false
+1-22,1,"البقرة 94","الجمعة 6",strong_candidate,recommended_candidate,"من دون الناس فتمنوا الموت ان كنتم صدقين",8,2,"فتمنوا",9,0.391,false
+1-23,1,"البقرة 104","آل عمران 73",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-24,1,"البقرة 111","النساء 124",weak,not_recommended_by_automatic_filter,"الجنة",1,0,"",3,0.1,false
+1-25,1,"البقرة 112","الحج 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+1-26,1,"البقرة 113","الأنعام 20، الأنعام 92، هود 17، العنكبوت 67، الصف 6",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",3,0.088,false
+1-27,1,"البقرة 113","المائدة 32، المائدة 40",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.018,false
+1-28,1,"البقرة 119","البقرة 144، الرعد 36",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.029,false
+1-29,1,"البقرة 121، البقرة 122","البقرة 46، البقرة 47",strong_candidate,recommended_candidate,"يبني اسرءيل اذكروا نعمتي التي انعمت عليكم واني فضلتكم علي العلمين",11,2,"فضلتكم، نعمتي، انعمت، اذكروا",12,0.375,false
+1-30,1,"البقرة 124","الحج 25",weak,not_recommended_by_automatic_filter,"للناس",1,0,"",2,0.051,false
+1-31,1,"البقرة 125","إبراهيم 34",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.059,false
+1-32,1,"البقرة 128","البقرة 150، آل عمران 163، الجمعة 1",weak,not_recommended_by_automatic_filter,"ومن",1,0,"",1,0.022,false
+1-33,1,"البقرة 135","آل عمران 83",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.036,false
+2-0,2,"البقرة 143","البقرة 149",weak,not_recommended_by_automatic_filter,"وما",1,0,"",3,0.058,false
+2-1,2,"البقرة 144","البقرة 119، الرعد 36",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",3,0.055,false
+2-2,2,"البقرة 146","آل عمران 59",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+2-3,2,"البقرة 150","البقرة 128، آل عمران 163، الجمعة 1",weak,not_recommended_by_automatic_filter,"ومن",1,0,"",1,0.022,false
+2-4,2,"البقرة 158","البقرة 173",strong_candidate,recommended_candidate,"الله فمن",2,2,"",5,0.122,false
+2-5,2,"البقرة 159","آل عمران 88، النور 4",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+2-6,2,"البقرة 161","آل عمران 87، النحل 84",strong_candidate,recommended_candidate,"عليهم لعنة الله والملئكة والناس اجمعين",6,2,"والناس، لعنة",8,0.571,false
+2-7,2,"البقرة 163","آل عمران 189",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+2-8,2,"البقرة 163","النحل 64، العنكبوت 62، الجاثية 4",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.048,false
+2-9,2,"البقرة 167","البقرة 207، النور 20",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.063,false
+2-10,2,"البقرة 169","المائدة 103، لقمان 20",needs_review,manual_review,"علي الله",2,72,"",4,0.16,false
+2-11,2,"البقرة 172","المائدة 2، الأنعام 144، النحل 114",strong_candidate,recommended_candidate,"ان كنتم اياه تعبدون",4,3,"واشكروا، اياه",5,0.238,false
+2-12,2,"البقرة 173","آل عمران 76",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+2-13,2,"البقرة 175","الحج 52، فصلت 51",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.045,false
+2-14,2,"البقرة 176","البقرة 214",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.053,false
+2-15,2,"البقرة 183","البقرة 184، البقرة 195",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",3,0.077,false
+2-16,2,"البقرة 187","النساء 28",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.034,false
+2-17,2,"البقرة 190","البقرة 216",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.071,false
+2-18,2,"البقرة 192","الأنفال 38",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+2-19,2,"البقرة 213","آل عمران 141",strong_candidate,recommended_candidate,"الله الذين ءامنوا",3,9,"",3,0.068,false
+2-20,2,"البقرة 217","الأنفال 71، الأنفال 73، الأنفال 74، التوبة 19",needs_review,manual_review,"سبيل الله",2,69,"",4,0.065,false
+2-21,2,"البقرة 224","المائدة 88",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+2-22,2,"البقرة 224","آل عمران 154، المائدة 100",weak,not_recommended_by_automatic_filter,"الله",1,0,"",4,0.059,false
+2-23,2,"البقرة 230","البقرة 231، الطلاق 1",strong_candidate,recommended_candidate,"وتلك حدود الله",3,3,"",6,0.113,false
+2-24,2,"البقرة 231","البقرة 230، الطلاق 1",strong_candidate,recommended_candidate,"فقد ظلم نفسه",3,2,"طلقتم، ظلم",12,0.19,false
+2-25,2,"البقرة 233","البقرة 239",weak,not_recommended_by_automatic_filter,"فان",1,0,"",3,0.045,false
+2-26,2,"البقرة 241","آل عمران 102، المائدة 88، النور 58",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.021,false
+2-27,2,"البقرة 242","يونس 59، النمل 72، غافر 60",needs_review,manual_review,"الله لكم",2,23,"",2,0.091,false
+2-28,2,"البقرة 244","الحديد 10",needs_review,manual_review,"في سبيل الله",3,44,"وقتلوا",4,0.108,false
+2-29,2,"البقرة 247","آل عمران 48",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+2-30,2,"البقرة 250","الحج 39",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.042,false
+3-0,3,"البقرة 253","البقرة 266",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.03,false
+3-1,3,"البقرة 263","النساء 37",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.04,false
+3-2,3,"البقرة 263","إبراهيم 17",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+3-3,3,"البقرة 270","الأنفال 28، التحريم 7، الفتح 4",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+3-4,3,"البقرة 276","التوبة 4، التوبة 10، الحج 40",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.065,false
+3-5,3,"البقرة 278","البقرة 23",needs_review,manual_review,"ان كنتم",2,81,"",4,0.148,false
+3-6,3,"البقرة 280","آل عمران 160",weak,not_recommended_by_automatic_filter,"وان",1,0,"",3,0.115,false
+3-7,3,"آل عمران 9","آل عمران 115، المجادلة 16",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+3-8,3,"آل عمران 10","الأنفال 51، الأنفال 53",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+3-9,3,"آل عمران 22","النساء 43، النساء 50",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.037,false
+3-10,3,"آل عمران 24","إبراهيم 50، الزمر 69",weak,not_recommended_by_automatic_filter,"النار",1,0,"",1,0.05,false
+3-11,3,"آل عمران 26","الأنعام 94، يونس 30، الروم 18",weak,not_recommended_by_automatic_filter,"كل",1,0,"",1,0.031,false
+3-12,3,"آل عمران 39","آل عمران 46",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.087,false
+3-13,3,"آل عمران 40","مريم 9",strong_candidate,recommended_candidate,"قال كذلك",2,5,"",3,0.115,false
+3-14,3,"آل عمران 43","هود 48، يوسف 101",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+3-15,3,"آل عمران 48","المائدة 109",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+3-16,3,"آل عمران 48","البقرة 247",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+3-17,3,"آل عمران 50","مريم 35، الزخرف 63",strong_candidate,recommended_candidate,"لكم بعض الذي",3,3,"",6,0.207,false
+3-18,3,"آل عمران 51","المائدة 110، الصف 13",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.05,false
+3-19,3,"آل عمران 54","المائدة 47، الأنعام 163",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.056,false
+3-20,3,"آل عمران 59","البقرة 146",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+3-21,3,"آل عمران 65","آل عمران 118، النساء 108",weak,not_recommended_by_automatic_filter,"وما",1,0,"",3,0.077,false
+3-22,3,"آل عمران 69","آل عمران 70، آل عمران 97، آل عمران 98",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",1,0.053,false
+3-23,3,"آل عمران 73","البقرة 104",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+3-24,3,"آل عمران 76","البقرة 173",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+3-25,3,"آل عمران 83","البقرة 135",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.036,false
+3-26,3,"آل عمران 87","البقرة 161، النحل 84",strong_candidate,recommended_candidate,"عليهم لعنة الله والملئكة والناس اجمعين",6,2,"والناس، لعنة",8,0.571,false
+3-27,3,"آل عمران 88","البقرة 159، النور 4",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",2,0.077,false
+4-0,4,"آل عمران 97","آل عمران 98، آل عمران 69، آل عمران 70",weak,not_recommended_by_automatic_filter,"علي",1,0,"",2,0.059,false
+4-1,4,"آل عمران 99","آل عمران 148",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.038,false
+4-2,4,"آل عمران 102","البقرة 241، المائدة 88، النور 58",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",5,0.1,false
+4-3,4,"آل عمران 103","آل عمران 109، آل عمران 113، التوبة 70",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.024,false
+4-4,4,"آل عمران 111","البقرة 60",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+4-5,4,"آل عمران 115","آل عمران 9، المجادلة 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+4-6,4,"آل عمران 118","آل عمران 65، النساء 108",weak,not_recommended_by_automatic_filter,"من",1,0,"",3,0.077,false
+4-7,4,"آل عمران 119","التوبة 49",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",2,0.051,false
+4-8,4,"آل عمران 125","الأنفال 9",strong_candidate,recommended_candidate,"من الملئكة",2,5,"",3,0.136,false
+4-9,4,"آل عمران 135","العنكبوت 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+4-10,4,"آل عمران 136","الأنعام 10، النحل 35، النمل 68، العنكبوت 19، الروم 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+4-11,4,"آل عمران 137","المائدة 45، النور 33",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.018,false
+4-12,4,"آل عمران 141","البقرة 213",strong_candidate,recommended_candidate,"الله الذين ءامنوا",3,9,"",3,0.068,false
+4-13,4,"آل عمران 144","يونس 99",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+4-14,4,"آل عمران 160","البقرة 280",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.115,false
+4-15,4,"آل عمران 163","البقرة 128، البقرة 150، الجمعة 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+4-16,4,"آل عمران 183","الحج 41، العنكبوت 17، فاطر 3، فاطر 24",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.048,false
+4-17,4,"آل عمران 184","الأنبياء 34، العنكبوت 56",needs_review,manual_review,"من قبلك",2,28,"",2,0.1,false
+4-18,4,"آل عمران 189","البقرة 163",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+4-19,4,"آل عمران 194","النساء 11",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.029,false
+4-20,4,"آل عمران 194","النساء 123، النحل 96، غافر 39",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.033,false
+5-0,5,"النساء 28","البقرة 187",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.034,false
+5-1,5,"النساء 35","البقرة 82",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+5-2,5,"النساء 36","الحديد 23",needs_review,manual_review,"لا يحب",2,23,"",3,0.073,false
+5-3,5,"النساء 37","التوبة 28، البقرة 263",strong_candidate,recommended_candidate,"الله من فضله",3,10,"",4,0.111,false
+5-4,5,"النساء 42","المائدة 5",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.043,false
+5-5,5,"النساء 43","آل عمران 22، النساء 50",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.037,false
+5-6,5,"النساء 45","المائدة 12، المائدة 40",weak,not_recommended_by_automatic_filter,"والله",1,0,"",1,0.042,false
+5-7,5,"النساء 47","النساء 115",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.022,false
+5-8,5,"النساء 51","محمد 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+5-9,5,"النساء 56","النساء 121",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+5-10,5,"النساء 63","إبراهيم 3",weak,not_recommended_by_automatic_filter,"اولئك",1,0,"",4,0.148,false
+5-11,5,"النساء 68","مريم 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+5-12,5,"النساء 73","النساء 113",strong_candidate,recommended_candidate,"لم تكن",2,5,"",6,0.154,false
+5-13,5,"النساء 74","النساء 97",weak,not_recommended_by_automatic_filter,"في",1,0,"",3,0.075,false
+5-14,5,"النساء 88","النساء 90",weak,not_recommended_by_automatic_filter,"فما",1,0,"",5,0.102,false
+5-15,5,"النساء 94","التوبة 19",needs_review,manual_review,"في سبيل الله",3,44,"",3,0.056,false
+5-16,5,"النساء 96","النحل 27، النحل 31",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.045,false
+5-17,5,"النساء 104","المائدة 47، الزمر 40",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+5-18,5,"النساء 108","آل عمران 118، آل عمران 65",weak,not_recommended_by_automatic_filter,"من",1,0,"",3,0.073,false
+5-19,5,"النساء 111","الأحزاب 57",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+5-20,5,"النساء 115","النساء 135",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+5-21,5,"النساء 124","فصلت 32",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+5-22,5,"النساء 134","المائدة 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+5-23,5,"النساء 136","النساء 167",strong_candidate,recommended_candidate,"ضللا بعيدا",2,4,"ضللا، بعيدا",3,0.094,false
+5-24,5,"النساء 138","النساء 143",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+6-0,6,"النساء 148","الأحزاب 53",weak,not_recommended_by_automatic_filter,"لا",1,0,"",4,0.065,false
+6-1,6,"النساء 156","النساء 170",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+6-2,6,"النساء 167","النساء 136",strong_candidate,recommended_candidate,"ضللا بعيدا",2,4,"ضللا، بعيدا",3,0.094,false
+6-3,6,"النساء 170","المائدة 76",weak,not_recommended_by_automatic_filter,"من",1,0,"",4,0.114,false
+6-4,6,"النساء 172","النور 37، فاطر 29، الشورى 25",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",2,0.059,false
+6-5,6,"النساء 175","النساء 10",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.08,false
+6-6,6,"المائدة 1","المائدة 7",needs_review,manual_review,"ان الله",2,257,"",3,0.083,false
+6-7,6,"المائدة 2","البقرة 172، الأنعام 144، النحل 114",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",5,0.102,false
+6-8,6,"المائدة 5","النساء 42",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.043,false
+6-9,6,"المائدة 7","النساء 134",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+6-10,6,"المائدة 9","المائدة 85",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+6-11,6,"المائدة 12","النساء 45، المائدة 40",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.034,false
+6-12,6,"المائدة 12","المائدة 13",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.028,false
+6-13,6,"المائدة 14","المائدة 18",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.019,false
+6-14,6,"المائدة 16","المائدة 71",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+6-15,6,"المائدة 19","البقرة 53، الصف 4",weak,not_recommended_by_automatic_filter,"الكتب",1,0,"",1,0.033,false
+6-16,6,"المائدة 31","الأعراف 100",weak,not_recommended_by_automatic_filter,"الارض",1,0,"",3,0.075,false
+6-17,6,"المائدة 35","الرعد 17، الزمر 46",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.041,false
+6-18,6,"المائدة 43","المائدة 44، المائدة 46",strong_candidate,recommended_candidate,"التورية فيها",2,2,"",4,0.082,false
+6-19,6,"المائدة 45","الحديد 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+6-20,6,"المائدة 47","النحل 92، الشورى 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.049,false
+6-21,6,"المائدة 47","آل عمران 54، الأنعام 163",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.056,false
+6-22,6,"المائدة 52","الأنعام 108، النحل 37، النور 52، فاطر 41",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",3,0.064,false
+6-23,6,"المائدة 63","المائدة 67",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.029,false
+6-24,6,"المائدة 68","البقرة 61، الحج 16",weak,not_recommended_by_automatic_filter,"علي",1,0,"",4,0.052,false
+6-25,6,"المائدة 75","الأعراف 187، يونس 48، الرعد 15، طه 88، الفرقان 2، سبأ 41",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.019,false
+7-0,7,"المائدة 85","المائدة 9",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+7-1,7,"المائدة 87","الأنفال 68، النحل 113",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+7-2,7,"المائدة 88","البقرة 224",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+7-3,7,"المائدة 88","البقرة 241، آل عمران 102، النور 58",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.045,false
+7-4,7,"المائدة 91","التغابن 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+7-5,7,"المائدة 94","المائدة 105",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",5,0.143,false
+7-6,7,"المائدة 100","البقرة 224، آل عمران 154",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+7-7,7,"المائدة 103","البقرة 169، لقمان 20",needs_review,manual_review,"علي الله",2,72,"",4,0.16,false
+7-8,7,"المائدة 109","آل عمران 48",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-9,7,"المائدة 110","آل عمران 51",weak,not_recommended_by_automatic_filter,"الله",1,0,"",3,0.05,false
+7-10,7,"الأنعام 3","يس 45",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.045,false
+7-11,7,"الأنعام 4","الشعراء 5",strong_candidate,recommended_candidate,"الا كانوا",2,6,"معرضين",5,0.333,false
+7-12,7,"الأنعام 5","الإسراء 16، طه 127، السجدة 25، يس 30، ص 2",needs_review,manual_review,"كانوا به يستهزءون",3,13,"",5,0.278,false
+7-13,7,"الأنعام 5","المؤمنون 30، المؤمنون 41",weak,not_recommended_by_automatic_filter,"بالحق",1,0,"",1,0.053,false
+7-14,7,"الأنعام 9","الرعد 31، الأنبياء 40",weak,not_recommended_by_automatic_filter,"ولو",1,0,"",1,0.02,false
+7-15,7,"الأنعام 10","آل عمران 136، النحل 35، النمل 68، العنكبوت 19، الروم 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+7-16,7,"الأنعام 11","الرعد 15",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.05,false
+7-17,7,"الأنعام 14","يونس 14، الزمر 12",strong_candidate,recommended_candidate,"اكون اول",2,2,"اكون",2,0.087,false
+7-18,7,"الأنعام 16","يونس 106",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+7-19,7,"الأنعام 17","الأنعام 60",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-20,7,"الأنعام 20","الأنعام 92، هود 17، العنكبوت 67، الصف 6",needs_review,manual_review,"لا يؤمنون",2,43,"",2,0.047,false
+7-21,7,"الأنعام 21","يونس 27",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.026,false
+7-22,7,"الأنعام 23","الأعراف 52، هود 20",weak,not_recommended_by_automatic_filter,"لم",1,0,"",2,0.067,false
+7-23,7,"الأنعام 24","الإسراء 45، الكهف 56",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-24,7,"الأنعام 24","محمد 15",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-25,7,"الأنعام 28","المؤمنون 36، الجاثية 23",weak,not_recommended_by_automatic_filter,"لما",1,0,"",1,0.056,false
+7-26,7,"الأنعام 30","الأنعام 139",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.026,false
+7-27,7,"الأنعام 31","الأنعام 69، العنكبوت 63، محمد 35، الحديد 19",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.063,false
+7-28,7,"الأنعام 31","الأعراف 168، يوسف 108",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.054,false
+7-29,7,"الأنعام 37","هود 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-30,7,"الأنعام 41","الأعراف 93",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-31,7,"الأنعام 43","الأعراف 164",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-32,7,"الأنعام 39","الأنعام 46",weak,not_recommended_by_automatic_filter,"من",1,0,"",3,0.086,false
+7-33,7,"الأنعام 47","الكهف 55",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.103,false
+7-34,7,"الأنعام 49","هود 30",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-35,7,"الأنعام 50","الأنعام 69، السجدة 3",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.026,false
+7-36,7,"الأنعام 51","الكهف 27",needs_review,manual_review,"من دونه",2,38,"",2,0.069,false
+7-37,7,"الأنعام 51","الأنعام 68",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.026,false
+7-38,7,"الأنعام 55","غافر 65",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-39,7,"الأنعام 70","الأعراف 187، يونس 105، الرعد 15، الأنبياء 65، الفرقان 54، سبأ 41",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.029,false
+7-40,7,"الأنعام 72","طه 101، النمل 86، النبأ 17",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-41,7,"الأنعام 73","الزخرف 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-42,7,"الأنعام 83","الأنبياء 71، العنكبوت 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-43,7,"الأنعام 90","الزمر 66",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+7-44,7,"الأنعام 91","الأنعام 154",weak,not_recommended_by_automatic_filter,"علي",1,0,"",7,0.146,false
+7-45,7,"الأنعام 92","الأنعام 20، هود 17، العنكبوت 67، الصف 6",strong_candidate,recommended_candidate,"يؤمنون به",2,6,"",5,0.102,false
+7-46,7,"الأنعام 94","يونس 30، الروم 18",needs_review,manual_review,"ما",1,0,"وضل",2,0.049,false
+7-47,7,"الأنعام 98","الأنعام 140",weak,not_recommended_by_automatic_filter,"قد",1,0,"",1,0.033,false
+7-48,7,"الأنعام 101","غافر 61",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+7-49,7,"الأنعام 108","النحل 37، النور 52، فاطر 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.057,false
+8-0,8,"الأنعام 111","الفرقان 30",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.033,false
+8-1,8,"الأنعام 111","الأنعام 136",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.043,false
+8-2,8,"الأنعام 115","يونس 65، الزخرف 19",needs_review,manual_review,"السميع العليم",2,15,"",2,0.105,false
+8-3,8,"الأنعام 116","النحل 124",weak,not_recommended_by_automatic_filter,"وان",1,0,"",1,0.032,false
+8-4,8,"الأنعام 118","الأنعام 120",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.05,false
+8-5,8,"الأنعام 121","يونس 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.028,false
+8-6,8,"الأنعام 129","الأعراف 34، الزمر 70",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.063,false
+8-7,8,"الأنعام 130","هود 116، القصص 58",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-8,8,"الأنعام 131","الأحقاف 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-9,8,"الأنعام 134","هود 92، الزمر 38",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.048,false
+8-10,8,"الأنعام 135","الأنعام 99",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.018,false
+8-11,8,"الأنعام 136","الأنعام 111",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.043,false
+8-12,8,"الأنعام 139","الأنعام 30",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.026,false
+8-13,8,"الأنعام 140","الأنعام 98",weak,not_recommended_by_automatic_filter,"قد",1,0,"",1,0.033,false
+8-14,8,"الأنعام 143","الأعراف 36، يونس 16",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.054,false
+8-15,8,"الأنعام 144","البقرة 172، المائدة 2، النحل 114",needs_review,manual_review,"ان الله",2,257,"",4,0.057,false
+8-16,8,"الأنعام 146","يوسف 109",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.04,false
+8-17,8,"الأنعام 147","النحل 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-18,8,"الأنعام 148","النحل 8",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.025,false
+8-19,8,"الأنعام 150","الإسراء 30، الفرقان 67",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.027,false
+8-20,8,"الأنعام 151","الإسراء 33",strong_candidate,recommended_candidate,"ولا تقتلوا النفس التي حرم الله الا بالحق",8,2,"النفس، تقتلوا",8,0.163,false
+8-21,8,"الأنعام 154","الأنعام 91",weak,not_recommended_by_automatic_filter,"ثم",1,0,"",7,0.146,false
+8-22,8,"الأنعام 157","الأعراف 52، النحل 32",weak,not_recommended_by_automatic_filter,"ورحمة",1,0,"",1,0.023,false
+8-23,8,"الأنعام 158","الروم 31",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.028,false
+8-24,8,"الأنعام 159","النمل 88، القصص 83",weak,not_recommended_by_automatic_filter,"شيء",1,0,"",3,0.088,false
+8-25,8,"الأنعام 163","الإسراء 14، فاطر 17، الزمر 6",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.051,false
+8-26,8,"الأنعام 163","الزمر 6",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.051,false
+8-27,8,"الأنعام 164","يونس 13، فاطر 38",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.028,false
+8-28,8,"الأعراف 7","المؤمنون 101",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-29,8,"الأعراف 8","المؤمنون 102",strong_candidate,recommended_candidate,"فمن ثقلت موزينه فاولئك هم المفلحون",6,2,"ثقلت، موزينه",6,0.667,false
+8-30,8,"الأعراف 9","الحجر 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-31,8,"الأعراف 10","البقرة 33، الحجر 30، الإسراء 60، الكهف 49، طه 115، ص 73",weak,not_recommended_by_automatic_filter,"لكم",1,0,"",2,0.069,false
+8-32,8,"الأعراف 13","الحجر 35، ص 78",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-33,8,"الأعراف 14","الحجر 36، ص 79",strong_candidate,recommended_candidate,"الي يوم يبعثون",3,5,"يبعثون",4,0.571,false
+8-34,8,"الأعراف 15","الحجر 38",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-35,8,"الأعراف 17","هود 118، ص 84",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.043,false
+8-36,8,"الأعراف 18","البقرة 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-37,8,"الأعراف 33","يونس 48، النحل 60، سبأ 29",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.027,false
+8-38,8,"الأعراف 37","ص 60",weak,not_recommended_by_automatic_filter,"قالوا",1,0,"",1,0.024,false
+8-39,8,"الأعراف 42","الزخرف 71",needs_review,manual_review,"فيها خلدون",2,19,"",2,0.071,false
+8-40,8,"الأعراف 43","الأعراف 49",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.044,false
+8-41,8,"الأعراف 44","هود 18",strong_candidate,recommended_candidate,"لعنة الله علي الظلمين",4,2,"لعنة",4,0.105,false
+8-42,8,"الأعراف 45","الأعراف 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-43,8,"الأعراف 50","العنكبوت 63",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.057,false
+8-44,8,"الأعراف 52","الأنعام 23، هود 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-45,8,"الأعراف 53","يونس 2، هود 6، الفرقان 58، السجدة 3، الحديد 3",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.018,false
+8-46,8,"الأعراف 53","النحل 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-47,8,"الأعراف 54","الأعراف 204",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.026,false
+8-48,8,"الأعراف 56","الفرقان 47، النمل 62",weak,not_recommended_by_automatic_filter,"الارض",1,0,"",2,0.069,false
+8-49,8,"الأعراف 58","هود 24، المؤمنون 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-50,8,"الأعراف 59","الأعراف 65، الأعراف 89، هود 26، المؤمنون 23، المؤمنون 32",strong_candidate,recommended_candidate,"ارسلنا نوحا الي قومه فقال يقوم اعبدوا الله ما لكم من اله غيره",13,2,"نوحا",13,0.565,false
+8-51,8,"الأعراف 60","الأعراف 66",strong_candidate,recommended_candidate,"من قومه انا لنريك في",5,2,"لنريك",7,0.467,false
+8-52,8,"الأعراف 61","الأعراف 67",strong_candidate,recommended_candidate,"ولكني رسول من رب العلمين",5,2,"ولكني",9,0.818,false
+8-53,8,"الأعراف 62","الأعراف 68",strong_candidate,recommended_candidate,"ابلغكم رسلت ربي",3,2,"ابلغكم، رسلت",4,0.286,false
+8-54,8,"الأعراف 63","الأعراف 71، الأعراف 82، يونس 72، الشعراء 118، النمل 56، العنكبوت 14",needs_review,manual_review,"من ربكم",2,31,"",2,0.059,false
+8-55,8,"الأعراف 64","هود 49",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-56,8,"الأعراف 65","الأعراف 74، الأعراف 87، الأعراف 108، الأعراف 126",weak,not_recommended_by_automatic_filter,"عاد",1,0,"",3,0.088,false
+8-57,8,"الأعراف 68","الأعراف 73",weak,not_recommended_by_automatic_filter,"لكم",1,0,"",1,0.028,false
+8-58,8,"الأعراف 69","يونس 77، الأحقاف 21",weak,not_recommended_by_automatic_filter,"جاءكم",1,0,"",1,0.028,false
+8-59,8,"الأعراف 70","يوسف 39، النجم 22",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.04,false
+8-60,8,"الأعراف 70","يونس 19، يونس 101",weak,not_recommended_by_automatic_filter,"كان",1,0,"",2,0.063,false
+8-61,8,"الأعراف 72","الأعراف 84، هود 60، هود 63",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-62,8,"الأعراف 77","الأعراف 90، هود 66، هود 93",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+8-63,8,"الأعراف 78","الأعراف 92",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-64,8,"الأعراف 79","النمل 53، العنكبوت 27",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-65,8,"الأعراف 80","النمل 54، العنكبوت 28",strong_candidate,recommended_candidate,"الفحشة ما سبقكم بها من احد من العلمين",8,2,"سبقكم، الفحشة، ولوطا",11,0.786,false
+8-66,8,"الأعراف 81","النمل 55، العنكبوت 23، العنكبوت 28",strong_candidate,recommended_candidate,"لتاتون الرجال شهوة من دون النساء بل انتم قوم",9,2,"شهوة، لتاتون، الرجال",9,0.692,false
+8-67,8,"الأعراف 83","الشعراء 172، النمل 57",strong_candidate,recommended_candidate,"فانجينه واهله الا امراته",4,2,"امراته، فانجينه، الغبرين، واهله",6,0.75,false
+8-68,8,"الأعراف 84","هود 83، هود 84، العنكبوت 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-69,8,"الأعراف 84","هود 85",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+8-70,8,"الأعراف 85","آل عمران 98",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.045,false
+8-71,8,"الأعراف 86","يونس 108",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.023,false
+9-0,9,"الأعراف 87","الأعراف 74، الأعراف 108، الأعراف 126، الأعراف 65",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.025,false
+9-1,9,"الأعراف 89","الأعراف 59، الأعراف 65، هود 26، المؤمنون 23، المؤمنون 32",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.019,false
+9-2,9,"الأعراف 90","الأعراف 77، هود 66، هود 93",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+9-3,9,"الأعراف 92","الأعراف 78",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-4,9,"الأعراف 93","الأنعام 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-5,9,"الأعراف 100","المائدة 31، الأعراف 36، يونس 73",weak,not_recommended_by_automatic_filter,"الارض",1,0,"",3,0.075,false
+9-6,9,"الأعراف 102","الأعراف 85، يونس 74، النمل 13",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.024,false
+9-7,9,"الأعراف 105، الأعراف 106، الأعراف 107","الشعراء 30، الشعراء 31، الشعراء 32",strong_candidate,recommended_candidate,"ان كنت من الصدقين فالقي عصاه فاذا هي ثعبان مبين",10,0,"ثعبان، عصاه، فات، فالقي",12,0.353,false
+9-8,9,"الأعراف 108","الأعراف 126",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-9,9,"الأعراف 108، الأعراف 109","الشعراء 33، الشعراء 34",strong_candidate,recommended_candidate,"ونزع يده فاذا هي بيضاء للنظرين قال",7,0,"ونزع، يده، للنظرين، لسحر، بيضاء",11,0.647,false
+9-10,9,"الأعراف 110، الأعراف 111","الشعراء 35، الشعراء 36",strong_candidate,recommended_candidate,"يريد ان يخرجكم من ارضكم",5,2,"ارجه، يخرجكم، ارضكم، فماذا، تامرون، واخاه، المدائن، حشرين",13,0.813,false
+9-11,9,"الأعراف 112","الشعراء 40",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-12,9,"الأعراف 113","الشعراء 41",strong_candidate,recommended_candidate,"لنا لاجرا ان كنا نحن الغلبين",6,2,"لاجرا، الغلبين، السحرة",8,0.571,false
+9-13,9,"الأعراف 114","طه 64",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-14,9,"الأعراف 115","يونس 80، طه 65، الشعراء 43",strong_candidate,recommended_candidate,"قالوا يموسي اما ان تلقي واما ان نكون",8,2,"تلقي، نكون",7,0.583,false
+9-15,9,"الأعراف 116، الأعراف 117","الشعراء 44، الشعراء 45",strong_candidate,recommended_candidate,"فاذا هي تلقف ما يافكون",5,2,"يافكون، تلقف",6,0.188,false
+9-16,9,"الأعراف 119، الأعراف 120، الأعراف 121","طه 69، الشعراء 45، الشعراء 46، الشعراء 47",strong_candidate,recommended_candidate,"السحرة سجدين قالوا ءامنا برب العلمين",6,0,"سجدين، السحرة، برب",6,0.316,false
+9-17,9,"الأعراف 122","طه 70، الشعراء 48",strong_candidate,recommended_candidate,"رب موسي وهرون",3,2,"وهرون",3,1,false
+9-18,9,"الأعراف 124","الشعراء 49",strong_candidate,recommended_candidate,"لاقطعن ايديكم وارجلكم من خلف",5,2,"لاقطعن، وارجلكم، خلف، ايديكم",6,0.261,false
+9-19,9,"الأعراف 134","الزخرف 49",strong_candidate,recommended_candidate,"ادع لنا ربك بما عهد عندك",6,2,"ادع، عندك، عهد",6,0.231,false
+9-20,9,"الأعراف 137","يونس 89",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.026,false
+9-21,9,"الأعراف 140","البقرة 48، إبراهيم 5",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.036,false
+9-22,9,"الأعراف 149","طه 85",weak,not_recommended_by_automatic_filter,"قد",1,0,"",2,0.08,false
+9-23,9,"الأعراف 158","الأعراف 180",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-24,9,"الأعراف 159","الأعراف 167، البقرة 56، البقرة 59",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-25,9,"الأعراف 160","البقرة 57",strong_candidate,recommended_candidate,"المن والسلوي كلوا من طيبت ما رزقنكم وما ظلمونا ولكن كانوا انفسهم يظلمون",13,2,"وظللنا، ظلمونا، المن، والسلوي، طيبت، رزقنكم",15,0.349,false
+9-26,9,"الأعراف 161","البقرة 58",strong_candidate,recommended_candidate,"منها حيث شئتم",3,2,"حطة، نغفر، وادخلوا، شئتم، الباب، وقولوا، القرية",14,0.538,false
+9-27,9,"الأعراف 164","الأنعام 43",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-28,9,"الأعراف 168","الأنعام 31، يوسف 108",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-29,9,"الأعراف 177","الكهف 16، الإسراء 96",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-30,9,"الأعراف 187","المائدة 75، الأنعام 70، يونس 48، يونس 105، الرعد 15، طه 88، الأنبياء 65، الفرقان 2، الفرقان 54، سبأ 41",needs_review,manual_review,"في السموت والارض",3,30,"",3,0.081,false
+9-31,9,"الأعراف 188","الزمر 5",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.022,false
+9-32,9,"الأعراف 199","فصلت 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-33,9,"الأعراف 204","الأعراف 54",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.026,false
+9-34,9,"الأنفال 1","الحج 34",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+9-35,9,"الأنفال 6","الأنفال 7",weak,not_recommended_by_automatic_filter,"الحق",1,0,"",1,0.032,false
+9-36,9,"الأنفال 9","آل عمران 125",strong_candidate,recommended_candidate,"من الملئكة",2,5,"",3,0.136,false
+9-37,9,"الأنفال 14","الأنفال 44",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-38,9,"الأنفال 21","الأنفال 54",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-39,9,"الأنفال 30","يونس 14، مريم 72، الحج 71، لقمان 6، سبأ 42، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.045,false
+9-40,9,"الأنفال 28","البقرة 270، الفتح 4، التحريم 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+9-41,9,"الأنفال 38","البقرة 192",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+9-42,9,"الأنفال 39","الحج 77",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+10-0,10,"الأنفال 44","الأنفال 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+10-1,10,"الأنفال 48","الأحزاب 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+10-2,10,"الأنفال 51","آل عمران 10، الأنفال 53",needs_review,manual_review,"وان الله",2,36,"",3,0.13,false
+10-3,10,"الأنفال 52","الرعد 10",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+10-4,10,"الأنفال 54","الأنفال 21",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+10-5,10,"الأنفال 61","الأنفال 70",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.03,false
+10-6,10,"الأنفال 68","المائدة 87، النحل 113",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+10-7,10,"الأنفال 71","البقرة 217، النساء 94، الأنفال 73، الأنفال 74، التوبة 19",needs_review,manual_review,"من قبل",2,92,"",3,0.067,false
+10-8,10,"التوبة 3","التوبة 6",needs_review,manual_review,"من المشركين",2,17,"",4,0.095,false
+10-9,10,"التوبة 4","البقرة 276، التوبة 10، الحج 40",needs_review,manual_review,"ان الله",2,257,"",5,0.109,false
+10-10,10,"التوبة 19","البقرة 217، النساء 94، الأنفال 71، الأنفال 73، الأنفال 74",needs_review,manual_review,"في سبيل الله",3,44,"",3,0.056,false
+10-11,10,"التوبة 25","التوبة 39، الفتح 25",needs_review,manual_review,"الله في",2,18,"",2,0.035,false
+10-12,10,"التوبة 28","البقرة 263، النساء 37",strong_candidate,recommended_candidate,"الله من فضله",3,10,"",4,0.111,false
+10-13,10,"التوبة 31","الصف 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.056,false
+10-14,10,"التوبة 32","الفتح 27، الصف 8",strong_candidate,recommended_candidate,"نوره ولو كره الكفرون",4,2,"نوره، بافوههم، نور، كره",8,0.5,false
+10-15,10,"التوبة 35","يوسف 39، الروم 29",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+10-16,10,"التوبة 38","هود 56",weak,not_recommended_by_automatic_filter,"ما",1,0,"",4,0.111,false
+10-17,10,"التوبة 40","التوبة 43، التوبة 80، التوبة 87، الحجرات 14",needs_review,manual_review,"ان الله",2,257,"",5,0.088,false
+10-18,10,"التوبة 43","التوبة 44",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.038,false
+10-19,10,"التوبة 48","العنكبوت 53",weak,not_recommended_by_automatic_filter,"وهم",1,0,"",1,0.037,false
+10-20,10,"التوبة 49","آل عمران 119",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.051,false
+10-21,10,"التوبة 54","التوبة 84",strong_candidate,recommended_candidate,"انهم كفروا بالله",3,2,"",6,0.214,false
+10-22,10,"التوبة 55","التوبة 61، التوبة 73، التوبة 95",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.025,false
+10-23,10,"التوبة 69","إبراهيم 8، غافر 30",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.024,false
+10-24,10,"التوبة 70","آل عمران 109، آل عمران 113، آل عمران 103",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+10-25,10,"التوبة 71","يونس 63، الدخان 56، الحديد 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.03,false
+10-26,10,"التوبة 72","التحريم 8",needs_review,manual_review,"جنت تجري من تحتها الانهر",5,26,"",6,0.105,false
+10-27,10,"التوبة 84","التوبة 54",strong_candidate,recommended_candidate,"انهم كفروا بالله",3,2,"",6,0.214,false
+10-28,10,"التوبة 85","التوبة 123، التوبة 126",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.069,false
+10-29,10,"التوبة 86","التوبة 92",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-0,11,"التوبة 93","التوبة 104",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.032,false
+11-1,11,"التوبة 95","التوبة 55، التوبة 61، التوبة 73",strong_candidate,recommended_candidate,"وماويهم جهنم",2,4,"وماويهم",2,0.077,false
+11-2,11,"التوبة 123","التوبة 85، التوبة 126",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.069,false
+11-3,11,"يونس 2","الأعراف 53، هود 6، الفرقان 58، السجدة 3، الحديد 3",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.018,false
+11-4,11,"يونس 11","الروم 32، الزمر 7، الزمر 48",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+11-5,11,"يونس 11","الأنعام 121",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.028,false
+11-6,11,"يونس 14","الأنفال 30، مريم 72، الحج 71، لقمان 6، سبأ 42، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"ثم",1,0,"",1,0.059,false
+11-7,11,"يونس 16","الأنعام 143، الأعراف 36",weak,not_recommended_by_automatic_filter,"قل",1,0,"",2,0.054,false
+11-8,11,"يونس 18","هود 109، فصلت 44، الشورى 13",weak,not_recommended_by_automatic_filter,"من",1,0,"",4,0.103,false
+11-9,11,"يونس 19","الرعد 6، الرعد 26، العنكبوت 49",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.061,false
+11-10,11,"يونس 20","الروم 35، فصلت 49",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.04,false
+11-11,11,"يونس 27","يونس 44، الأنعام 21",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.03,false
+11-12,11,"يونس 28","الرعد 42، الإسراء 95، العنكبوت 51",weak,not_recommended_by_automatic_filter,"جميعا",1,0,"",2,0.059,false
+11-13,11,"يونس 30","آل عمران 26، الأنعام 94، الروم 18",needs_review,manual_review,"ما",1,0,"وضل",2,0.049,false
+11-14,11,"يونس 32","غافر 5",weak,not_recommended_by_automatic_filter,"الحق",1,0,"",1,0.033,false
+11-15,11,"يونس 36","يوسف 110",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.029,false
+11-16,11,"يونس 37","هود 12",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.021,false
+11-17,11,"يونس 41","الزخرف 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-18,11,"يونس 45","الرعد 39، غافر 76",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+11-19,11,"يونس 47","الأنبياء 37، النمل 70، السجدة 27، سبأ 28، يس 47، الملك 24",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.043,false
+11-20,11,"يونس 48","الأعراف 33، النحل 60، سبأ 29",strong_candidate,recommended_candidate,"ويقولون متي هذا الوعد ان كنتم صدقين",7,6,"متي، الوعد",7,1,false
+11-21,11,"يونس 48","المائدة 75، الأنعام 70، الأعراف 187، يونس 105، الرعد 15، طه 88، الأنبياء 65، الفرقان 2، الفرقان 54، سبأ 41",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.021,false
+11-22,11,"يونس 53","سبأ 32",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-23,11,"يونس 59","البقرة 242، النمل 72، غافر 60",needs_review,manual_review,"الله لكم",2,23,"",2,0.091,false
+11-24,11,"يونس 60","سبأ 2",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.031,false
+11-25,11,"يونس 63","التوبة 71، الدخان 56، الحديد 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-26,11,"يونس 64","يس 75",weak,not_recommended_by_automatic_filter,"لهم",1,0,"",2,0.1,false
+11-27,11,"يونس 65","الحج 17، النمل 86، الزمر 67",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.037,false
+11-28,11,"يونس 65","الأنعام 115، الزخرف 19",needs_review,manual_review,"السميع العليم",2,15,"",2,0.105,false
+11-29,11,"يونس 66","النمل 85، القصص 72، غافر 60",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.081,false
+11-30,11,"يونس 68","النحل 115",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.049,false
+11-31,11,"يونس 72","الأعراف 63",weak,not_recommended_by_automatic_filter,"من",1,0,"",3,0.125,false
+11-32,11,"يونس 73","المائدة 31، الأعراف 36، الأعراف 100",needs_review,manual_review,"كذبوا بايتنا",2,18,"",2,0.077,false
+11-33,11,"يونس 74","الأعراف 102",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.036,false
+11-34,11,"يونس 75","القصص 47، غافر 24",needs_review,manual_review,"الي فرعون",2,13,"",2,0.105,false
+11-35,11,"يونس 77","الأعراف 69، الأحقاف 21",weak,not_recommended_by_automatic_filter,"جاءكم",1,0,"",1,0.028,false
+11-36,11,"يونس 77","هود 52",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.037,false
+11-37,11,"يونس 79","الشعراء 40",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-38,11,"يونس 80","الأعراف 115، طه 65، الشعراء 43",strong_candidate,recommended_candidate,"قال لهم موسي القوا ما انتم ملقون",7,2,"ملقون، القوا",7,0.7,false
+11-39,11,"يونس 87","الشعراء 200",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-40,11,"يونس 89","الأعراف 137",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.026,false
+11-41,11,"يونس 92","النحل 123، السجدة 24، الجاثية 16",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.04,false
+11-42,11,"يونس 99","آل عمران 144",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+11-43,11,"يونس 101","الأعراف 70، يونس 19",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.033,false
+11-44,11,"يونس 103","النمل 90",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+11-45,11,"يونس 105","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، الرعد 15، طه 88، الأنبياء 65، الفرقان 2، الفرقان 54، سبأ 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.031,false
+11-46,11,"يونس 106","الأنعام 16",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+11-47,11,"يونس 107","الزمر 40",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+11-48,11,"يونس 108","الأعراف 86",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.023,false
+12-0,12,"هود 5","الأنعام 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-1,12,"هود 6","الأعراف 53، يونس 2، الفرقان 58، السجدة 3، الحديد 3",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.043,false
+12-2,12,"هود 9","فصلت 49",weak,not_recommended_by_automatic_filter,"الانسن",1,0,"",1,0.048,false
+12-3,12,"هود 12","يونس 37",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.021,false
+12-4,12,"هود 13","القصص 49",needs_review,manual_review,"ان كنتم صدقين",3,28,"",7,0.304,false
+12-5,12,"هود 16","يوسف 111، غافر 58",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.057,false
+12-6,12,"هود 17","البقرة 113، الأنعام 20، الأنعام 92، العنكبوت 67، الصف 6",strong_candidate,recommended_candidate,"يؤمنون به",2,6,"",5,0.102,false
+12-7,12,"هود 18","الأعراف 44",strong_candidate,recommended_candidate,"لعنة الله علي الظلمين",4,2,"لعنة",4,0.105,false
+12-8,12,"هود 20","الأنعام 23، الأعراف 52",weak,not_recommended_by_automatic_filter,"لم",1,0,"",2,0.067,false
+12-9,12,"هود 21","النحل 108",needs_review,manual_review,"اولئك الذين",2,26,"",2,0.111,false
+12-10,12,"هود 24","الأعراف 58، المؤمنون 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-11,12,"هود 25","الزخرف 64",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-12,12,"هود 25","الأحقاف 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-13,12,"هود 26","الأعراف 59، الأعراف 65، الأعراف 89، المؤمنون 23، المؤمنون 32",strong_candidate,recommended_candidate,"اني اخاف عليكم عذاب يوم",5,4,"",6,0.24,false
+12-14,12,"هود 27","هود 62، هود 87",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.023,false
+12-15,12,"هود 28","هود 50",needs_review,manual_review,"قال يقوم",2,19,"",4,0.129,false
+12-16,12,"هود 30","الأنعام 49",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-17,12,"هود 35","يوسف 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-18,12,"هود 36","المؤمنون 26",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.05,false
+12-19,12,"هود 39","المؤمنون 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-20,12,"هود 48","آل عمران 43، يوسف 101",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-21,12,"هود 49","الأعراف 64",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-22,12,"هود 51","نوح 10، نوح 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-23,12,"هود 52","يونس 77",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.037,false
+12-24,12,"هود 56","التوبة 38",weak,not_recommended_by_automatic_filter,"الله",1,0,"",4,0.111,false
+12-25,12,"هود 57","هود 65، هود 93",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.027,false
+12-26,12,"هود 59","هود 98",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-27,12,"هود 60","الأعراف 72، الأعراف 84، هود 63",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.029,false
+12-28,12,"هود 61","إبراهيم 8",weak,not_recommended_by_automatic_filter,"الله",1,0,"",3,0.083,false
+12-29,12,"هود 66","الأعراف 77، الأعراف 90، هود 93",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.031,false
+12-30,12,"هود 67","هود 94",strong_candidate,recommended_candidate,"الذين ظلموا الصيحة فاصبحوا في ديرهم جثمين",7,2,"جثمين، الصيحة، فاصبحوا، ديرهم",7,0.368,false
+12-31,12,"هود 68","العنكبوت 30",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-32,12,"هود 69","الذاريات 27",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.053,false
+12-33,12,"هود 76","العنكبوت 32",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-34,12,"هود 80","الحجر 64",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-35,12,"هود 81","الحجر 73",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-36,12,"هود 83","الأعراف 84، هود 84، العنكبوت 35",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+12-37,12,"هود 92","الأنعام 134، الزمر 38",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.048,false
+12-38,12,"هود 95","غافر 22، الزخرف 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-39,12,"هود 109","فصلت 44",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.043,false
+12-40,12,"هود 111","الشورى 14",weak,not_recommended_by_automatic_filter,"وان",1,0,"",2,0.057,false
+12-41,12,"هود 116","الأنعام 130، القصص 58",needs_review,manual_review,"الا قليلا",2,23,"",3,0.079,false
+12-42,12,"هود 118","الأعراف 17، ص 84",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.043,false
+12-43,12,"يوسف 1","الزخرف 2",weak,not_recommended_by_automatic_filter,"المبين",1,0,"",1,0.167,false
+12-44,12,"يوسف 17","يوسف 82",weak,not_recommended_by_automatic_filter,"كنا",1,0,"",1,0.038,false
+12-45,12,"يوسف 20","يوسف 55",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+12-46,12,"يوسف 21","يوسف 58، يوسف 64، يوسف 67، يوسف 68، يوسف 93",needs_review,manual_review,"ولكن اكثر الناس لا يعلمون",5,11,"",7,0.135,false
+12-47,12,"يوسف 21","القصص 13",needs_review,manual_review,"لا يعلمون",2,43,"",4,0.091,false
+12-48,12,"يوسف 39","الأعراف 70، النجم 22",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.04,false
+12-49,12,"يوسف 39","التوبة 35، الروم 29",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+13-0,13,"يوسف 55","يوسف 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-1,13,"يوسف 58","يوسف 21، يوسف 64، يوسف 67، يوسف 68، يوسف 93",weak,not_recommended_by_automatic_filter,"عليه",1,0,"",1,0.04,false
+13-2,13,"يوسف 66","إبراهيم 11، الزمر 37",weak,not_recommended_by_automatic_filter,"من",1,0,"",5,0.122,false
+13-3,13,"يوسف 68","هود 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-4,13,"يوسف 72","يوسف 84، يوسف 90، يوسف 94",weak,not_recommended_by_automatic_filter,"قالوا",1,0,"",1,0.033,false
+13-5,13,"يوسف 77","يوسف 87",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.053,false
+13-6,13,"يوسف 82","يوسف 17",weak,not_recommended_by_automatic_filter,"كنا",1,0,"",1,0.038,false
+13-7,13,"يوسف 101","آل عمران 43، هود 48",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-8,13,"يوسف 108","النحل 42، الأنبياء 6، الأنبياء 24، الحج 51",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+13-9,13,"يوسف 108","الأنعام 31، الأعراف 168",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.054,false
+13-10,13,"يوسف 109","الأنعام 146",weak,not_recommended_by_automatic_filter,"الا",1,0,"",2,0.04,false
+13-11,13,"يوسف 110","يونس 36",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.029,false
+13-12,13,"يوسف 111","هود 16، غافر 58",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.057,false
+13-13,13,"الرعد 6","يونس 19، الرعد 26، العنكبوت 49",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.061,false
+13-14,13,"الرعد 12","النور 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-15,13,"الرعد 10","الأنفال 52",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+13-16,13,"الرعد 15","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، طه 88، الأنبياء 65، الفرقان 2، الفرقان 54، سبأ 41",needs_review,manual_review,"في السموت والارض",3,30,"",3,0.081,false
+13-17,13,"الرعد 15","الأنعام 11",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.05,false
+13-18,13,"الرعد 17","المائدة 35، الزمر 46",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.041,false
+13-19,13,"الرعد 21","إبراهيم 30، فاطر 28",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.074,false
+13-20,13,"الرعد 22","غافر 7",weak,not_recommended_by_automatic_filter,"ربهم",1,0,"",1,0.023,false
+13-21,13,"الرعد 24","البقرة 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-22,13,"الرعد 25","الإسراء 29، القصص 81، العنكبوت 61، الروم 36، سبأ 35، سبأ 38، الزمر 51، الشورى 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",4,0.125,false
+13-23,13,"الرعد 31","الأنعام 9، الأنبياء 40",weak,not_recommended_by_automatic_filter,"ولو",1,0,"",1,0.02,false
+13-24,13,"الرعد 31","الحج 43",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-25,13,"الرعد 32","الزمر 22، الزمر 35، غافر 32",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+13-26,13,"الرعد 36","البقرة 119، البقرة 144",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.029,false
+13-27,13,"الرعد 37","الروم 46، غافر 77",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.031,false
+13-28,13,"الرعد 39","يونس 45، غافر 76",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+13-29,13,"الرعد 42","يونس 28، الإسراء 95، العنكبوت 51",weak,not_recommended_by_automatic_filter,"جميعا",1,0,"",2,0.059,false
+13-30,13,"إبراهيم 3","النساء 63",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",4,0.148,false
+13-31,13,"إبراهيم 5","البقرة 48، الأعراف 140",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.036,false
+13-32,13,"إبراهيم 8","التوبة 69، غافر 30",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.024,false
+13-33,13,"إبراهيم 8","هود 61",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.083,false
+13-34,13,"إبراهيم 17","البقرة 263",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+13-35,13,"إبراهيم 20","غافر 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-36,13,"إبراهيم 21","الشورى 20",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.022,false
+13-37,13,"إبراهيم 31","البقرة 21",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.032,false
+13-38,13,"إبراهيم 33","النحل 17",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+13-39,13,"إبراهيم 34","البقرة 125",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.059,false
+13-40,13,"إبراهيم 50","آل عمران 24، الزمر 69",weak,not_recommended_by_automatic_filter,"النار",1,0,"",1,0.05,false
+14-0,14,"الحجر 3","الشعراء 207",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-1,14,"الحجر 4","المؤمنون 42",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.077,false
+14-2,14,"الحجر 11، الحجر 12","الشعراء 199، الشعراء 200",strong_candidate,recommended_candidate,"في قلوب المجرمين",3,2,"",6,0.333,false
+14-3,14,"الحجر 18","ق 6",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+14-4,14,"الحجر 19","الأعراف 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-5,14,"الحجر 22","ق 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-6,14,"الحجر 27","ص 70",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-7,14,"الحجر 28، الحجر 29، الحجر 30، الحجر 31","ص 71، ص 72، ص 73، ص 74",strong_candidate,recommended_candidate,"فاذا سويته ونفخت فيه من روحي فقعوا له سجدين فسجد الملئكة كلهم اجمعون الا ابليس",15,0,"سويته، ونفخت، روحي، فقعوا، فسجد، كلهم، اجمعون، سجدين، للملئكة، ابليس",21,0.6,false
+14-8,14,"الحجر 33، الحجر 34، الحجر 35، الحجر 36، الحجر 37، الحجر 38","ص 76، ص 77، ص 78، ص 79، ص 80، ص 81",strong_candidate,recommended_candidate,"الي يوم الدين قال رب فانظرني الي يوم يبعثون قال فانك من المنظرين الي يوم الوقت المعلوم",17,0,"فانظرني، الوقت، المعلوم، المنظرين، رجيم، فاخرج، يبعثون، فانك",17,0.5,false
+14-9,14,"الحجر 35","الأعراف 13، ص 78",strong_candidate,recommended_candidate,"الي يوم الدين",3,2,"",5,0.714,false
+14-10,14,"الحجر 36","الأعراف 14، ص 79",strong_candidate,recommended_candidate,"قال رب فانظرني الي يوم يبعثون",6,2,"فانظرني، يبعثون",6,1,false
+14-11,14,"الحجر 39، الحجر 40","ص 82، ص 83",strong_candidate,recommended_candidate,"اجمعين الا عبادك منهم المخلصين",5,0,"عبادك، المخلصين",6,0.375,false
+14-12,14,"الحجر 46، الحجر 47","الصافات 43، الصافات 44",strong_candidate,recommended_candidate,"علي سرر متقبلين",3,2,"متقبلين، سرر",4,0.267,false
+14-13,14,"الحجر 51","الذاريات 24",strong_candidate,recommended_candidate,"ضيف ابرهيم",2,2,"ضيف",2,0.25,false
+14-14,14,"الحجر 56، الحجر 57، الحجر 58","الذاريات 30، الذاريات 31، الذاريات 32",strong_candidate,recommended_candidate,"قال فما خطبكم ايها المرسلون قالوا انا ارسلنا الي قوم مجرمين",11,0,"خطبكم، المرسلون، ايها، مجرمين",11,0.458,false
+14-15,14,"الحجر 59","النمل 56",strong_candidate,recommended_candidate,"ءال لوط",2,4,"",3,0.167,false
+14-16,14,"الحجر 64","هود 80",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-17,14,"الحجر 73","هود 81",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-18,14,"الحجر 81","الشعراء 148",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-19,14,"الحجر 87","طه 130",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-20,14,"النحل 1","غافر 14",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.063,false
+14-21,14,"النحل 3","يس 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-22,14,"النحل 8","الأنعام 148",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.025,false
+14-23,14,"النحل 11","الأعراف 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-24,14,"النحل 13","فاطر 11",weak,not_recommended_by_automatic_filter,"وما",1,0,"",4,0.118,false
+14-25,14,"النحل 14","لقمان 9",weak,not_recommended_by_automatic_filter,"وهو",1,0,"",1,0.037,false
+14-26,14,"النحل 17","إبراهيم 33",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-27,14,"النحل 22","البقرة 76، هود 4، يس 75، التغابن 3",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.125,false
+14-28,14,"النحل 27","النساء 96، النحل 31",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-29,14,"النحل 28","الزمر 71، غافر 75",needs_review,manual_review,"بما كنتم",2,29,"",2,0.074,false
+14-30,14,"النحل 29","الزمر 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-31,14,"النحل 32","الأنعام 157، الأعراف 52",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.045,false
+14-32,14,"النحل 33","الزمر 47، الزمر 50، الجاثية 32",needs_review,manual_review,"الذين من قبلهم",3,24,"",4,0.138,false
+14-33,14,"النحل 34","الأنعام 147",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-34,14,"النحل 35","آل عمران 136، الأنعام 10، النمل 68، العنكبوت 19، الروم 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.027,false
+14-35,14,"النحل 37","المائدة 52، الأنعام 108، النور 52، فاطر 41",weak,not_recommended_by_automatic_filter,"ان",1,0,"",4,0.114,false
+14-36,14,"النحل 41","العنكبوت 58",needs_review,manual_review,"والذين",1,0,"لنبوئنهم",3,0.1,false
+14-37,14,"النحل 42","يوسف 108، الأنبياء 6، الأنبياء 24، الحج 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-38,14,"النحل 53","الروم 32",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+14-39,14,"النحل 54","العنكبوت 65، الروم 33",strong_candidate,recommended_candidate,"ثم اذا",2,8,"بربهم",5,0.238,false
+14-40,14,"النحل 57","الزخرف 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-41,14,"النحل 60","فاطر 44",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-42,14,"النحل 60","الأعراف 33، يونس 48، سبأ 29",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.027,false
+14-43,14,"النحل 64","البقرة 163، العنكبوت 62، الجاثية 4",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.048,false
+14-44,14,"النحل 65","المؤمنون 20",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.042,false
+14-45,14,"النحل 69","الحج 4",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+14-46,14,"النحل 71","الشورى 10",weak,not_recommended_by_automatic_filter,"فيه",1,0,"",2,0.061,false
+14-47,14,"النحل 71","العنكبوت 66",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-48,14,"النحل 72","الحج 70",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.033,false
+14-49,14,"النحل 75","الكهف 31",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.02,false
+14-50,14,"النحل 77","السجدة 8، الملك 22",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.036,false
+14-51,14,"النحل 83","النحل 88",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.053,false
+14-52,14,"النحل 84","البقرة 161، آل عمران 87",weak,not_recommended_by_automatic_filter,"كفروا",1,0,"",1,0.038,false
+14-53,14,"النحل 89","العنكبوت 44",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.031,false
+14-54,14,"النحل 92","المائدة 47، الشورى 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.049,false
+14-55,14,"النحل 95","النحل 96، العنكبوت 6، الزمر 34",needs_review,manual_review,"عند الله",2,61,"",2,0.077,false
+14-56,14,"النحل 96","آل عمران 194، النساء 123، غافر 39",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.037,false
+14-57,14,"النحل 108","هود 21",needs_review,manual_review,"اولئك الذين",2,26,"",2,0.111,false
+14-58,14,"النحل 109","النحل 118",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-59,14,"النحل 110","البقرة 280، آل عمران 160، الزمر 69",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.038,false
+14-60,14,"النحل 113","المائدة 87، الأنفال 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+14-61,14,"النحل 114","البقرة 172، المائدة 2، الأنعام 144",strong_candidate,recommended_candidate,"ان كنتم اياه تعبدون",4,3,"واشكروا، اياه",5,0.238,false
+14-62,14,"النحل 115","يونس 68",weak,not_recommended_by_automatic_filter,"وما",1,0,"",2,0.049,false
+14-63,14,"النحل 123","يونس 92، السجدة 24، الجاثية 16",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.04,false
+14-64,14,"النحل 124","الأنعام 116",weak,not_recommended_by_automatic_filter,"وان",1,0,"",1,0.032,false
+14-65,14,"النحل 126","النمل 69",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-0,15,"الإسراء 8","الكهف 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-1,15,"الإسراء 14","الأنعام 163، فاطر 17، الزمر 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-2,15,"الإسراء 16","الأنعام 5، طه 127، السجدة 25، يس 30، ص 2",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.042,false
+15-3,15,"الإسراء 20","الإسراء 47، الفرقان 8",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-4,15,"الإسراء 21","الإسراء 28، الإسراء 38",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-5,15,"الإسراء 29","الرعد 25، القصص 81، العنكبوت 61، الروم 36، سبأ 35، سبأ 38، الزمر 51، الشورى 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-6,15,"الإسراء 30","الأنعام 150، الفرقان 67",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.027,false
+15-7,15,"الإسراء 33","الأنعام 151",strong_candidate,recommended_candidate,"ولا تقتلوا النفس التي حرم الله الا بالحق",8,2,"النفس، تقتلوا",8,0.163,false
+15-8,15,"الإسراء 36","لقمان 17",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.065,false
+15-9,15,"الإسراء 40","الإسراء 88، الكهف 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-10,15,"الإسراء 45","الأنعام 24، الكهف 56",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+15-11,15,"الإسراء 48","الإسراء 97، المؤمنون 81، النمل 66، الصافات 15، الصافات 52، الواقعة 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-12,15,"الإسراء 57","الأحزاب 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-13,15,"الإسراء 60","البقرة 33، الأعراف 10، الحجر 30، الكهف 49، طه 115، ص 73",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.023,false
+15-14,15,"الإسراء 74","الإسراء 85",weak,not_recommended_by_automatic_filter,"قليلا",1,0,"",1,0.05,false
+15-15,15,"الإسراء 82","فصلت 50",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.024,false
+15-16,15,"الإسراء 93","الكهف 54",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.054,false
+15-17,15,"الإسراء 95","يونس 28، الرعد 42، العنكبوت 51",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.032,false
+15-18,15,"الإسراء 96","الكهف 16، الأعراف 177",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-19,15,"الإسراء 97","الكهف 105",needs_review,manual_review,"يوم القيمة",2,60,"",3,0.081,false
+15-20,15,"الإسراء 98","الأحقاف 32",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-21,15,"الكهف 16","الأعراف 177، الإسراء 96",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-22,15,"الكهف 27","الأنعام 51",needs_review,manual_review,"من دونه",2,38,"",2,0.069,false
+15-23,15,"الكهف 30","الحج 22، فاطر 32",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.091,false
+15-24,15,"الكهف 31","النحل 75",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.02,false
+15-25,15,"الكهف 35","فصلت 49",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-26,15,"الكهف 37","الجن 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-27,15,"الكهف 42","القصص 80",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-28,15,"الكهف 45","مريم 75",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.022,false
+15-29,15,"الكهف 51","القصص 63",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.036,false
+15-30,15,"الكهف 55","الأنعام 47",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.103,false
+15-31,15,"الكهف 56","الأنعام 24، الإسراء 45",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+15-32,15,"الكهف 56","السجدة 21",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+15-33,15,"الكهف 66، الكهف 67","الكهف 71، الكهف 72، الكهف 74، الكهف 75",strong_candidate,recommended_candidate,"انك لن تستطيع معي صبرا",5,3,"تستطيع، صبرا",6,0.188,false
+16-0,16,"الكهف 74، الكهف 75","الكهف 71، الكهف 72، الكهف 66، الكهف 67",strong_candidate,recommended_candidate,"انك لن تستطيع معي صبرا",5,3,"فانطلقا، تستطيع، جئت، اقل، صبرا",14,0.438,false
+16-1,16,"الكهف 77","الكهف 81",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.032,false
+16-2,16,"الكهف 105","الإسراء 97",needs_review,manual_review,"يوم القيمة",2,60,"",3,0.081,false
+16-3,16,"الكهف 109","فصلت 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-4,16,"مريم 3","مريم 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-5,16,"مريم 8","مريم 20",strong_candidate,recommended_candidate,"اني يكون لي غلم",4,3,"غلم",4,0.2,false
+16-6,16,"مريم 9","آل عمران 40",strong_candidate,recommended_candidate,"قال كذلك",2,5,"",3,0.115,false
+16-7,16,"مريم 13، مريم 14","مريم 31، مريم 32",needs_review,manual_review,"وبرا",1,0,"وبرا، جبارا",3,0.12,false
+16-8,16,"مريم 30","مريم 54",needs_review,manual_review,"الكتب",1,0,"نبيا",2,0.118,false
+16-9,16,"مريم 35","آل عمران 50، الزخرف 63",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+16-10,16,"مريم 36","الزخرف 64",strong_candidate,recommended_candidate,"ربي وربكم فاعبدوه هذا صرط مستقيم",6,3,"فاعبدوه، وربكم",7,0.7,false
+16-11,16,"مريم 51","طه 79",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-12,16,"مريم 57","النساء 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-13,16,"مريم 59","الفرقان 69، القصص 66",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-14,16,"مريم 61","الواقعة 24، النبأ 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-15,16,"مريم 72","الأنفال 30، يونس 14، الحج 71، لقمان 6، سبأ 42، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.045,false
+16-16,16,"مريم 72","العنكبوت 11، يس 46، الأحقاف 10",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.083,false
+16-17,16,"مريم 74","الجن 23",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.043,false
+16-18,16,"مريم 73","مريم 97",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-19,16,"مريم 75","الكهف 45",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.022,false
+16-20,16,"مريم 89","الشورى 4",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-21,16,"مريم 96","الدخان 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-22,16,"طه 8، طه 9","النازعات 14، النازعات 15",strong_candidate,recommended_candidate,"اتيك حديث موسي",3,2,"اتيك، حديث",3,0.188,false
+16-23,16,"طه 9","القصص 28، النمل 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-24,16,"طه 11","النازعات 15",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-25,16,"طه 15","القصص 86",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.042,false
+16-26,16,"طه 21","القصص 31",strong_candidate,recommended_candidate,"ولا تخف",2,2,"تخف",2,0.083,false
+16-27,16,"طه 23","طه 42، النازعات 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-28,16,"طه 39","القصص 11، القصص 12",weak,not_recommended_by_automatic_filter,"له",1,0,"",2,0.059,false
+16-29,16,"طه 46","الشعراء 15",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.077,false
+16-30,16,"طه 52","الزخرف 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-31,16,"طه 53","طه 127",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.036,false
+16-32,16,"طه 64","الأعراف 114",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-33,16,"طه 65","الأعراف 115، يونس 80، الشعراء 43",strong_candidate,recommended_candidate,"قالوا يموسي اما ان تلقي واما ان نكون",8,2,"تلقي، نكون",7,0.583,false
+16-34,16,"طه 69","الأعراف 119، الأعراف 120، الأعراف 121، الشعراء 45، الشعراء 46، الشعراء 47",strong_candidate,recommended_candidate,"تلقف ما",2,3,"تلقف",2,0.077,false
+16-35,16,"طه 70","الأعراف 122، الشعراء 48",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-36,16,"طه 76","الشعراء 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-37,16,"طه 85","الأعراف 149",weak,not_recommended_by_automatic_filter,"قد",1,0,"",2,0.08,false
+16-38,16,"طه 88","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، الرعد 15، الأنبياء 65، الفرقان 2، الفرقان 54، سبأ 41",weak,not_recommended_by_automatic_filter,"لهم",1,0,"",1,0.029,false
+16-39,16,"طه 101","الأنعام 72، النمل 86، النبأ 17",weak,not_recommended_by_automatic_filter,"فيه",1,0,"",1,0.048,false
+16-40,16,"طه 108","سبأ 22",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.061,false
+16-41,16,"طه 113","المؤمنون 115",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-42,16,"طه 115","البقرة 33، الأعراف 10، الحجر 30، الإسراء 60، الكهف 49، ص 73",weak,not_recommended_by_automatic_filter,"ولقد",1,0,"",1,0.048,false
+16-43,16,"طه 122","البقرة 37",strong_candidate,recommended_candidate,"فتاب عليه",2,2,"فتاب",3,0.214,false
+16-44,16,"طه 127","الأنعام 5، الإسراء 16، السجدة 25، يس 30، ص 2",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+16-45,16,"طه 129","ق 38",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.05,false
+16-46,16,"طه 130","الحجر 87",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+16-47,16,"طه 133","القصص 46",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.069,false
+17-0,17,"الأنبياء 1","الشعراء 4",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-1,17,"الأنبياء 6","يوسف 108، النحل 42، الأنبياء 24، الحج 51",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+17-2,17,"الأنبياء 15","الدخان 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-3,17,"الأنبياء 27","المؤمنون 56",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.083,false
+17-4,17,"الأنبياء 34","آل عمران 184، العنكبوت 56",needs_review,manual_review,"من قبلك",2,28,"",2,0.1,false
+17-5,17,"الأنبياء 37","يونس 47، النمل 70، السجدة 27، سبأ 28، يس 47، الملك 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+17-6,17,"الأنبياء 40","الأنعام 9، الرعد 31",weak,not_recommended_by_automatic_filter,"بل",1,0,"",2,0.041,false
+17-7,17,"الأنبياء 43","الزخرف 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-8,17,"الأنبياء 46","لقمان 15",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+17-9,17,"الأنبياء 65","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، الرعد 15، طه 88، الفرقان 2، الفرقان 54، سبأ 41",weak,not_recommended_by_automatic_filter,"ثم",1,0,"",2,0.065,false
+17-10,17,"الأنبياء 69","الصافات 97",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-11,17,"الأنبياء 70","الأنبياء 80",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-12,17,"الأنبياء 71","الأنعام 83، العنكبوت 26",weak,not_recommended_by_automatic_filter,"الي",1,0,"",1,0.053,false
+17-13,17,"الأنبياء 72","النور 36",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.05,false
+17-14,17,"الأنبياء 72","السجدة 23، القصص 40",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-15,17,"الأنبياء 73","الأنبياء 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-16,17,"الأنبياء 74","الأنبياء 85",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+17-17,17,"الأنبياء 75","الصافات 75، الصافات 114",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-18,17,"الأنبياء 82","ص 40",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.059,false
+17-19,17,"الأنبياء 83","ص 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-20,17,"الأنبياء 90","التحريم 11",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.027,false
+17-21,17,"الأنبياء 91","المؤمنون 51",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.048,false
+17-22,17,"الأنبياء 92","المؤمنون 52",strong_candidate,recommended_candidate,"هذه امتكم امة وحدة وانا ربكم",6,2,"امتكم",6,0.6,false
+17-23,17,"الأنبياء 108","الجن 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-24,17,"الحج 2","الحج 7، لقمان 19",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.032,false
+17-25,17,"الحج 4","فاطر 10، غافر 66",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.063,false
+17-26,17,"الحج 4","النحل 69",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+17-27,17,"الحج 6","غافر 58",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-28,17,"الحج 13","الحج 22",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.048,false
+17-29,17,"الحج 16","البقرة 61، المائدة 68",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.033,false
+17-30,17,"الحج 17","يونس 65، النمل 86، الزمر 67",needs_review,manual_review,"يوم القيمة",2,60,"",3,0.094,false
+17-31,17,"الحج 21","السجدة 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-32,17,"الحج 22","الكهف 30، فاطر 32",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.091,false
+17-33,17,"الحج 25","البقرة 124",weak,not_recommended_by_automatic_filter,"للناس",1,0,"",2,0.051,false
+17-34,17,"الحج 33","الحج 66",weak,not_recommended_by_automatic_filter,"ثم",1,0,"",1,0.056,false
+17-35,17,"الحج 34","الأنفال 1",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+17-36,17,"الحج 39","البقرة 250",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.042,false
+17-37,17,"الحج 40","البقرة 276، التوبة 10، التوبة 4",needs_review,manual_review,"ان الله",2,257,"",5,0.109,false
+17-38,17,"الحج 41، الحج 42","ص 11، ص 12، ق 11، ق 12",strong_candidate,recommended_candidate,"كذبت قبلهم قوم نوح وعاد",5,2,"وعاد",5,0.143,false
+17-39,17,"الحج 41","آل عمران 183، العنكبوت 17، فاطر 3، فاطر 24",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.048,false
+17-40,17,"الحج 43","الرعد 31",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-41,17,"الحج 44","الحج 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-42,17,"الحج 50","سبأ 4، سبأ 37",strong_candidate,recommended_candidate,"لهم مغفرة ورزق كريم",4,4,"ورزق",7,0.636,false
+17-43,17,"الحج 52","البقرة 175، فصلت 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-44,17,"الحج 60","لقمان 28، فاطر 12، الحديد 5",needs_review,manual_review,"ان الله",2,257,"",3,0.13,false
+17-45,17,"الحج 61","لقمان 29",strong_candidate,recommended_candidate,"الله يولج اليل في النهار ويولج النهار في اليل",9,2,"يولج، ويولج",7,0.28,false
+17-46,17,"الحج 62","فاطر 26، الزمر 20",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.071,false
+17-47,17,"الحج 64","لقمان 19",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.048,false
+17-48,17,"الحج 68","البقرة 112",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+17-49,17,"الحج 70","النحل 72",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.033,false
+17-50,17,"الحج 71","الأنفال 30، يونس 14، مريم 72، لقمان 6، سبأ 42، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.034,false
+17-51,17,"الحج 77","الأنفال 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-0,18,"المؤمنون 4، المؤمنون 5، المؤمنون 6، المؤمنون 7، المؤمنون 8، المؤمنون 9","المعارج 28، المعارج 29، المعارج 30، المعارج 31، المعارج 32، المعارج 33",strong_candidate,recommended_candidate,"والذين هم لفروجهم حفظون الا علي ازوجهم او ما ملكت ايمنهم فانهم غير ملومين فمن ابتغي وراء ذلك فاولئك هم العادون والذين هم لامنتهم وعهدهم رعون والذين هم",28,0,"لفروجهم، حفظون، ملومين، العادون، لامنتهم، وعهدهم، رعون، ابتغي، ازوجهم، فانهم",23,0.697,false
+18-1,18,"المؤمنون 20","النحل 65",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.042,false
+18-2,18,"المؤمنون 21","غافر 79",strong_candidate,recommended_candidate,"ومنها تاكلون",2,4,"ومنها",4,0.211,false
+18-3,18,"المؤمنون 22","الأعراف 58، هود 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-4,18,"المؤمنون 23","القصص 35، فصلت 13",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-5,18,"المؤمنون 23","الأعراف 59، الأعراف 65، الأعراف 89، هود 26، المؤمنون 32",strong_candidate,recommended_candidate,"ارسلنا نوحا الي قومه فقال يقوم اعبدوا الله ما لكم من اله غيره",13,2,"نوحا",13,0.565,false
+18-6,18,"المؤمنون 25، المؤمنون 26","المؤمنون 38، المؤمنون 39",strong_candidate,recommended_candidate,"قال رب انصرني بما كذبون",5,2,"انصرني، كذبون",9,0.409,false
+18-7,18,"المؤمنون 26","هود 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-8,18,"المؤمنون 26","هود 36",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.05,false
+18-9,18,"المؤمنون 30","الأنعام 5، المؤمنون 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-10,18,"المؤمنون 36","الأنعام 28، الجاثية 23",weak,not_recommended_by_automatic_filter,"لما",1,0,"",1,0.056,false
+18-11,18,"المؤمنون 42","الحجر 4",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.077,false
+18-12,18,"المؤمنون 50","سبأ 10",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-13,18,"المؤمنون 51","الأنبياء 91",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.048,false
+18-14,18,"المؤمنون 52","الأنبياء 92",strong_candidate,recommended_candidate,"هذه امتكم امة وحدة وانا ربكم",6,2,"امتكم",6,0.6,false
+18-15,18,"المؤمنون 52","الروم 31",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-16,18,"المؤمنون 56","الأنبياء 27",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.083,false
+18-17,18,"المؤمنون 65","المؤمنون 104، الجاثية 30",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-18,18,"المؤمنون 69","الزخرف 77",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-19,18,"المؤمنون 78","الملك 23",strong_candidate,recommended_candidate,"لكم السمع والابصر والافدة قليلا ما تشكرون",7,3,"والافدة، والابصر",8,0.571,false
+18-20,18,"المؤمنون 81","الإسراء 97، الإسراء 48، النمل 66، الصافات 15، الصافات 52، الواقعة 46",weak,not_recommended_by_automatic_filter,"بل",1,0,"",1,0.071,false
+18-21,18,"المؤمنون 82","النمل 67",weak,not_recommended_by_automatic_filter,"اءذا",1,0,"",1,0.063,false
+18-22,18,"المؤمنون 95","فصلت 33",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-23,18,"المؤمنون 101، المؤمنون 102","الأعراف 7، الأعراف 8",strong_candidate,recommended_candidate,"فمن ثقلت موزينه فاولئك هم المفلحون",6,2,"ثقلت، موزينه",7,0.292,false
+18-24,18,"المؤمنون 115","طه 113",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-25,18,"النور 4","البقرة 159، آل عمران 88",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",2,0.077,false
+18-26,18,"النور 20","البقرة 207، البقرة 167",needs_review,manual_review,"الله",1,0,"رءوف",2,0.118,false
+18-27,18,"النور 26","الأحزاب 52",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-28,18,"النور 33","آل عمران 137، المائدة 45",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.018,false
+18-29,18,"النور 33","النور 45",weak,not_recommended_by_automatic_filter,"الله",1,0,"",4,0.068,false
+18-30,18,"النور 36","الأنبياء 72",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.05,false
+18-31,18,"النور 37","النساء 172، فاطر 29، الشورى 25",needs_review,manual_review,"تجرة",1,0,"تجرة",3,0.094,false
+18-32,18,"النور 42","الرعد 12، الروم 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-33,18,"النور 52","المائدة 52، الأنعام 108، النحل 37، فاطر 41",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+18-34,18,"النور 58","البقرة 241، آل عمران 102، المائدة 88",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",5,0.1,false
+18-35,18,"النور 60","الفتح 16",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.042,false
+18-36,18,"الفرقان 2","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، الرعد 15، طه 88، الأنبياء 65، الفرقان 54، سبأ 41",needs_review,manual_review,"السموت والارض",2,133,"",3,0.07,false
+18-37,18,"الفرقان 6","الفرقان 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+18-38,18,"الفرقان 8","الإسراء 47، الإسراء 20",strong_candidate,recommended_candidate,"الظلمون ان تتبعون الا رجلا مسحورا",6,2,"تتبعون، مسحورا، رجلا",6,0.222,false
+19-0,19,"الفرقان 30","الأنعام 111",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.033,false
+19-1,19,"الفرقان 37","العنكبوت 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-2,19,"الفرقان 42","الجاثية 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-3,19,"الفرقان 47","الأعراف 56، النمل 62",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-4,19,"الفرقان 51","الأحزاب 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-5,19,"الفرقان 54","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، الرعد 15، طه 88، الأنبياء 65، الفرقان 2، سبأ 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.029,false
+19-6,19,"الفرقان 56","ص 85",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-7,19,"الفرقان 58","الأعراف 53، يونس 2، هود 6، السجدة 3، الحديد 3",weak,not_recommended_by_automatic_filter,"الذي",1,0,"",1,0.022,false
+19-8,19,"الفرقان 67","الأنعام 150",weak,not_recommended_by_automatic_filter,"والذين",1,0,"",1,0.028,false
+19-9,19,"الفرقان 69","مريم 59، القصص 66",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-10,19,"الشعراء 4","الأنبياء 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-11,19,"الشعراء 5","الأنعام 4",strong_candidate,recommended_candidate,"الا كانوا",2,6,"معرضين",5,0.333,false
+19-12,19,"الشعراء 14","الشعراء 61",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-13,19,"الشعراء 15","طه 46",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.077,false
+19-14,19,"الشعراء 23","الدخان 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-15,19,"الشعراء 25","الصافات 125، الدخان 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-16,19,"الشعراء 30، الشعراء 31، الشعراء 32","الأعراف 105، الأعراف 106، الأعراف 107",strong_candidate,recommended_candidate,"ان كنت من الصدقين فالقي عصاه فاذا هي ثعبان مبين",10,0,"ثعبان، عصاه، فات، فالقي",12,0.353,false
+19-17,19,"الشعراء 33، الشعراء 34","الأعراف 108، الأعراف 109",strong_candidate,recommended_candidate,"ونزع يده فاذا هي بيضاء للنظرين قال",7,0,"ونزع، يده، للنظرين، لسحر، بيضاء",11,0.647,false
+19-18,19,"الشعراء 35، الشعراء 36","الأعراف 110، الأعراف 111",strong_candidate,recommended_candidate,"يريد ان يخرجكم من ارضكم",5,2,"ارجه، يخرجكم، ارضكم، فماذا، تامرون، واخاه، المدائن، حشرين",13,0.813,false
+19-19,19,"الشعراء 40","الأعراف 112، يونس 79",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-20,19,"الشعراء 41","الأعراف 113",strong_candidate,recommended_candidate,"لنا لاجرا ان كنا نحن الغلبين",6,2,"لاجرا، الغلبين، السحرة",8,0.571,false
+19-21,19,"الشعراء 43","طه 65",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-22,19,"الشعراء 44، الشعراء 45","الأعراف 116، الأعراف 117",strong_candidate,recommended_candidate,"فاذا هي تلقف ما يافكون",5,2,"يافكون، تلقف",6,0.188,false
+19-23,19,"الشعراء 45، الشعراء 46، الشعراء 47","الأعراف 119، الأعراف 120، الأعراف 121، طه 69",strong_candidate,recommended_candidate,"السحرة سجدين قالوا ءامنا برب العلمين",6,0,"سجدين، السحرة، برب",6,0.316,false
+19-24,19,"الشعراء 48","الأعراف 122، طه 70",strong_candidate,recommended_candidate,"رب موسي وهرون",3,2,"وهرون",3,1,false
+19-25,19,"الشعراء 49","الأعراف 124",strong_candidate,recommended_candidate,"لاقطعن ايديكم وارجلكم من خلف",5,2,"لاقطعن، وارجلكم، خلف، ايديكم",6,0.261,false
+19-26,19,"الشعراء 51","طه 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-27,19,"الشعراء 58","الدخان 27",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-28,19,"الشعراء 69","الصافات 84",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-29,19,"الشعراء 82","الصافات 99",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-30,19,"الشعراء 89","ق 30",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.077,false
+19-31,19,"الشعراء 92","غافر 73",strong_candidate,recommended_candidate,"لهم اين ما كنتم",4,2,"",4,0.444,false
+19-32,19,"الشعراء 115","الشعراء 166",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-33,19,"الشعراء 118","الأعراف 71، الأعراف 82، الأعراف 63، النمل 56، العنكبوت 14",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.032,false
+19-34,19,"الشعراء 130، الشعراء 131","الشعراء 149، الشعراء 150",strong_candidate,recommended_candidate,"فاتقوا الله واطيعون",3,10,"",3,0.273,false
+19-35,19,"الشعراء 131","الشعراء 183",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-36,19,"الشعراء 133، الشعراء 134","الشعراء 146، الشعراء 147، الدخان 24، الدخان 25",needs_review,manual_review,"وعيون",1,0,"وعيون",1,0.091,false
+19-37,19,"الشعراء 148","الحجر 81",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-38,19,"الشعراء 151","النمل 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-39,19,"الشعراء 152، الشعراء 153","الشعراء 184، الشعراء 185",strong_candidate,recommended_candidate,"قالوا انما انت من المسحرين",5,2,"المسحرين",5,0.313,false
+19-40,19,"الشعراء 169، الشعراء 170، الشعراء 171","الصافات 133، الصافات 134، الصافات 135",strong_candidate,recommended_candidate,"واهله اجمعين الا عجوزا في الغبرين",6,0,"عجوزا، الغبرين، واهله",6,0.333,false
+19-41,19,"الشعراء 172","الأعراف 83، النمل 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-42,19,"الشعراء 199، الشعراء 200","الحجر 11، الحجر 12",strong_candidate,recommended_candidate,"في قلوب المجرمين",3,2,"",6,0.333,false
+19-43,19,"الشعراء 201","الزخرف 65",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-44,19,"الشعراء 203، الشعراء 204","الصافات 175، الصافات 176",strong_candidate,recommended_candidate,"افبعذابنا يستعجلون",2,2,"افبعذابنا، يستعجلون",2,0.222,false
+19-45,19,"الشعراء 207","الحجر 3",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-46,19,"النمل 2","البقرة 2، الأنفال 2، لقمان 3",weak,not_recommended_by_automatic_filter,"هدي",1,0,"",1,0.111,false
+19-47,19,"النمل 6","طه 9، القصص 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-48,19,"النمل 7","القصص 29",strong_candidate,recommended_candidate,"اني ءانست نارا",3,3,"بخبر، تصطلون، لاهله، ءانست، ءاتيكم",12,0.414,false
+19-49,19,"النمل 9","القصص 30",strong_candidate,recommended_candidate,"انا الله",2,3,"",3,0.143,false
+19-50,19,"النمل 11","القصص 31",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.034,false
+19-51,19,"النمل 13","الأعراف 85، الأعراف 102، يونس 74",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-52,19,"النمل 14","سبأ 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-53,19,"النمل 16، النمل 17","النمل 82، النمل 83، فصلت 18، فصلت 19",strong_candidate,recommended_candidate,"فهم يوزعون",2,3,"يوزعون",2,0.054,false
+19-54,19,"النمل 18","الأحقاف 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-55,19,"النمل 23","العنكبوت 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-56,19,"النمل 39","لقمان 11",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+19-57,19,"النمل 52","فصلت 17",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.042,false
+19-58,19,"النمل 53","الأعراف 79، العنكبوت 27",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+19-59,19,"النمل 54","الأعراف 80، العنكبوت 28",strong_candidate,recommended_candidate,"ولوطا اذ قال لقومه اتاتون الفحشة",6,2,"اتاتون، الفحشة، ولوطا",6,0.429,false
+19-60,19,"النمل 55","الأعراف 81، العنكبوت 23، العنكبوت 28",strong_candidate,recommended_candidate,"لتاتون الرجال شهوة من دون النساء بل انتم قوم",9,2,"شهوة، لتاتون، الرجال",9,0.692,false
+19-61,19,"النمل 56","الحجر 59",strong_candidate,recommended_candidate,"ءال لوط",2,4,"",3,0.167,false
+19-62,19,"النمل 56","الأعراف 71، الأعراف 82، الأعراف 63، الشعراء 118، العنكبوت 14",strong_candidate,recommended_candidate,"كان جواب قومه الا ان قالوا",6,4,"قريتكم، يتطهرون، جواب، اناس",11,0.647,false
+19-63,19,"النمل 57","الأعراف 83، الشعراء 172",strong_candidate,recommended_candidate,"فانجينه واهله الا امراته",4,2,"امراته، فانجينه، الغبرين، واهله",6,0.75,false
+20-0,20,"النمل 62","الأعراف 56، الفرقان 47",weak,not_recommended_by_automatic_filter,"الارض",1,0,"",2,0.069,false
+20-1,20,"النمل 66","الإسراء 97، الإسراء 48، المؤمنون 81، الصافات 15، الصافات 52، الواقعة 46",weak,not_recommended_by_automatic_filter,"بل",1,0,"",1,0.071,false
+20-2,20,"النمل 67","المؤمنون 82",weak,not_recommended_by_automatic_filter,"اءذا",1,0,"",1,0.063,false
+20-3,20,"النمل 68","آل عمران 136، الأنعام 10، النحل 35، العنكبوت 19، الروم 41",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.042,false
+20-4,20,"النمل 69","النحل 126",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-5,20,"النمل 70","يونس 47، الأنبياء 37، السجدة 27، سبأ 28، يس 47، الملك 24",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.069,false
+20-6,20,"النمل 72","البقرة 242، يونس 59، غافر 60",weak,not_recommended_by_automatic_filter,"لكم",1,0,"",1,0.067,false
+20-7,20,"النمل 73","القصص 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-8,20,"النمل 79","الروم 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-9,20,"النمل 80","الروم 52",strong_candidate,recommended_candidate,"لا تسمع الموتي ولا تسمع الصم الدعاء اذا ولوا مدبرين",10,2,"ولوا، الدعاء، الصم، مدبرين",9,0.818,false
+20-10,20,"النمل 85","يونس 66، القصص 72، غافر 60",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-11,20,"النمل 86","الأنعام 72، طه 101، النبأ 17",weak,not_recommended_by_automatic_filter,"فيه",1,0,"",1,0.048,false
+20-12,20,"النمل 86","يونس 65، الحج 17، الزمر 67",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.042,false
+20-13,20,"النمل 88","الأنعام 159، القصص 83",weak,not_recommended_by_automatic_filter,"الله",1,0,"",3,0.088,false
+20-14,20,"النمل 89","القصص 83",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-15,20,"النمل 90","يونس 103",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-16,20,"القصص 12","طه 39",weak,not_recommended_by_automatic_filter,"علي",1,0,"",2,0.059,false
+20-17,20,"القصص 13","يوسف 21",needs_review,manual_review,"لا يعلمون",2,43,"",4,0.091,false
+20-18,20,"القصص 17","القصص 20",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.04,false
+20-19,20,"القصص 19","يس 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-20,20,"القصص 26","الصافات 101",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-21,20,"القصص 28","طه 9، النمل 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-22,20,"القصص 29","النمل 7",strong_candidate,recommended_candidate,"اني ءانست نارا",3,3,"بخبر، تصطلون، لاهله، ءانست، ءاتيكم",12,0.414,false
+20-23,20,"القصص 30","النمل 9",strong_candidate,recommended_candidate,"انا الله",2,3,"",3,0.143,false
+20-24,20,"القصص 31","النمل 11",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.034,false
+20-25,20,"القصص 31","طه 21",strong_candidate,recommended_candidate,"ولا تخف",2,2,"تخف",2,0.083,false
+20-26,20,"القصص 35","سبأ 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-27,20,"القصص 35","المؤمنون 23، فصلت 13",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-28,20,"القصص 36","القصص 84",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.063,false
+20-29,20,"القصص 37","غافر 36",weak,not_recommended_by_automatic_filter,"وقال",1,0,"",1,0.038,false
+20-30,20,"القصص 39","الذاريات 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-31,20,"القصص 40","الأنبياء 72، السجدة 23",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.043,false
+20-32,20,"القصص 43","القصص 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-33,20,"القصص 45","السجدة 2",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-34,20,"القصص 46","طه 133",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.069,false
+20-35,20,"القصص 47","يونس 75، غافر 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.032,false
+20-36,20,"القصص 49","هود 13",needs_review,manual_review,"ان كنتم صدقين",3,28,"",7,0.304,false
+20-37,20,"القصص 58","الأنعام 130، هود 116",needs_review,manual_review,"الا قليلا",2,23,"",3,0.079,false
+20-38,20,"القصص 59","الشورى 35",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.08,false
+20-39,20,"القصص 63","الكهف 51",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.036,false
+20-40,20,"القصص 66","مريم 59، الفرقان 69",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-41,20,"القصص 79","الروم 55",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.032,false
+20-42,20,"القصص 80","الكهف 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-43,20,"القصص 81","الرعد 25، الإسراء 29، العنكبوت 61، الروم 36، سبأ 35، سبأ 38، الزمر 51، الشورى 11",weak,not_recommended_by_automatic_filter,"به",1,0,"",4,0.125,false
+20-44,20,"القصص 83","الأنعام 159، النمل 88",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.031,false
+20-45,20,"القصص 86","طه 15",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.042,false
+20-46,20,"العنكبوت 3","الجاثية 20، محمد 28",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.053,false
+20-47,20,"العنكبوت 6","النحل 96، النحل 95، الزمر 34، فصلت 26",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+20-48,20,"العنكبوت 7","لقمان 13، الأحقاف 14",needs_review,manual_review,"كانوا يعملون",2,35,"",2,0.105,false
+20-49,20,"العنكبوت 7","لقمان 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-50,20,"العنكبوت 11","مريم 72، يس 46، الأحقاف 10",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.083,false
+20-51,20,"العنكبوت 14","الأعراف 71، الأعراف 82، الأعراف 63، الشعراء 118، النمل 56",weak,not_recommended_by_automatic_filter,"قومه",1,0,"",2,0.074,false
+20-52,20,"العنكبوت 17","آل عمران 183، الحج 41، فاطر 3، فاطر 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",4,0.089,false
+20-53,20,"العنكبوت 19","آل عمران 136، الأنعام 10، النحل 35، النمل 68، الروم 41",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.059,false
+20-54,20,"العنكبوت 23","الأعراف 81، النمل 55، العنكبوت 28",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.043,false
+20-55,20,"العنكبوت 26","الأنعام 83، الأنبياء 71",weak,not_recommended_by_automatic_filter,"الي",1,0,"",1,0.053,false
+20-56,20,"العنكبوت 26","الحديد 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-57,20,"العنكبوت 27","الأعراف 79، النمل 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-58,20,"العنكبوت 28","الأعراف 80، النمل 54",strong_candidate,recommended_candidate,"الفحشة ما سبقكم بها من احد من العلمين",8,2,"سبقكم، الفحشة، ولوطا",11,0.786,false
+20-59,20,"العنكبوت 28","الأعراف 81، النمل 55، العنكبوت 23",strong_candidate,recommended_candidate,"انكم لتاتون",2,2,"لتاتون",3,0.143,false
+20-60,20,"العنكبوت 30","هود 68",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-61,20,"العنكبوت 32","هود 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-62,20,"العنكبوت 35","الأعراف 84، هود 83",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-63,20,"العنكبوت 37","الفرقان 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+20-64,20,"العنكبوت 37","النمل 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-0,21,"العنكبوت 44","النحل 89",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.031,false
+21-1,21,"العنكبوت 46","العنكبوت 48",weak,not_recommended_by_automatic_filter,"ولا",1,0,"",1,0.029,false
+21-2,21,"العنكبوت 49","يونس 19، الرعد 6، الرعد 26",weak,not_recommended_by_automatic_filter,"وما",1,0,"",2,0.069,false
+21-3,21,"العنكبوت 51","يونس 28، الرعد 42، الإسراء 95",weak,not_recommended_by_automatic_filter,"عليهم",1,0,"",2,0.074,false
+21-4,21,"العنكبوت 53","التوبة 48",weak,not_recommended_by_automatic_filter,"وهم",1,0,"",1,0.037,false
+21-5,21,"العنكبوت 56","آل عمران 184، الأنبياء 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-6,21,"العنكبوت 57","آل عمران 135",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-7,21,"العنكبوت 58","النحل 41",needs_review,manual_review,"والذين",1,0,"لنبوئنهم",3,0.1,false
+21-8,21,"العنكبوت 60","لقمان 24، الزمر 37، الزخرف 8، الزخرف 86",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.095,false
+21-9,21,"العنكبوت 61","الرعد 25، الإسراء 29، القصص 81، الروم 36، سبأ 35، سبأ 38، الزمر 51، الشورى 11",needs_review,manual_review,"السموت والارض",2,133,"",3,0.107,false
+21-10,21,"العنكبوت 62","البقرة 163، النحل 64، الجاثية 4",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.048,false
+21-11,21,"العنكبوت 63","الأنعام 69، الأنعام 31، محمد 35، الحديد 19",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.034,false
+21-12,21,"العنكبوت 63","الأعراف 50",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.057,false
+21-13,21,"العنكبوت 64","لقمان 31",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-14,21,"العنكبوت 65","النحل 54، الروم 33",needs_review,manual_review,"دعوا",1,0,"دعوا",3,0.1,false
+21-15,21,"العنكبوت 66","النحل 71",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-16,21,"العنكبوت 67","البقرة 113، الأنعام 20، الأنعام 92، هود 17، الصف 6",weak,not_recommended_by_automatic_filter,"يؤمنون",1,0,"",1,0.038,false
+21-17,21,"العنكبوت 67","الزمر 31",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-18,21,"الروم 8","فاطر 43، غافر 20، غافر 81",weak,not_recommended_by_automatic_filter,"في",1,0,"",3,0.075,false
+21-19,21,"الروم 11","الروم 13، الروم 54، الجاثية 26",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.091,false
+21-20,21,"الروم 18","آل عمران 26، الأنعام 94، يونس 30",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-21,21,"الروم 21","الشورى 28",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+21-22,21,"الروم 29","التوبة 35، يوسف 39",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+21-23,21,"الروم 31","الأنعام 158",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.028,false
+21-24,21,"الروم 31","المؤمنون 52",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-25,21,"الروم 32","يونس 11، الزمر 7، الزمر 48",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+21-26,21,"الروم 32","النحل 53",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.045,false
+21-27,21,"الروم 35","يونس 20، فصلت 49",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-28,21,"الروم 35","الشورى 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-29,21,"الروم 36","الرعد 25، الإسراء 29، القصص 81، العنكبوت 61، سبأ 35، سبأ 38، الزمر 51، الشورى 11",weak,not_recommended_by_automatic_filter,"هم",1,0,"",1,0.038,false
+21-30,21,"الروم 41","آل عمران 136، الأنعام 10، النحل 35، النمل 68، العنكبوت 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-31,21,"الروم 43","فاطر 38",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.087,false
+21-32,21,"الروم 46","الرعد 37، غافر 77",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.031,false
+21-33,21,"الروم 47","الرعد 12، النور 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-34,21,"الروم 47","فاطر 8",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+21-35,21,"الروم 51","النمل 79",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-36,21,"الروم 52","النمل 80",strong_candidate,recommended_candidate,"لا تسمع الموتي ولا تسمع الصم الدعاء اذا ولوا مدبرين",10,2,"ولوا، الدعاء، الصم، مدبرين",9,0.818,false
+21-37,21,"الروم 55","القصص 79",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.032,false
+21-38,21,"الروم 56","غافر 51",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.036,false
+21-39,21,"الروم 57","الزمر 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-40,21,"الروم 59","غافر 54، غافر 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-41,21,"لقمان 3","البقرة 2، الأنفال 2، النمل 2",weak,not_recommended_by_automatic_filter,"هدي",1,0,"",1,0.111,false
+21-42,21,"لقمان 4","البقرة 4",strong_candidate,recommended_candidate,"هم يوقنون",2,3,"",2,0.111,false
+21-43,21,"لقمان 5","الجاثية 8",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-44,21,"لقمان 6","الأنفال 30، يونس 14، مريم 72، الحج 71، سبأ 42، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+21-45,21,"لقمان 6","الجاثية 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-46,21,"لقمان 9","النحل 14",weak,not_recommended_by_automatic_filter,"وهو",1,0,"",1,0.037,false
+21-47,21,"لقمان 11","النمل 39",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+21-48,21,"لقمان 13","العنكبوت 7، الأحقاف 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-49,21,"لقمان 14","العنكبوت 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-50,21,"لقمان 15","الأنبياء 46",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+21-51,21,"لقمان 17","الإسراء 36",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.065,false
+21-52,21,"لقمان 17","الحديد 22",strong_candidate,recommended_candidate,"ان ذلك",2,9,"",5,0.172,false
+21-53,21,"لقمان 19","الحج 7، الحج 2",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.1,false
+21-54,21,"لقمان 19","الحج 64",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.048,false
+21-55,21,"لقمان 20","البقرة 169، المائدة 103",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.057,false
+21-56,21,"لقمان 28","الحج 60، فاطر 12، الحديد 5",needs_review,manual_review,"ان الله",2,257,"",3,0.13,false
+21-57,21,"لقمان 29","الحج 61",strong_candidate,recommended_candidate,"الله يولج اليل في النهار ويولج النهار في اليل",9,2,"يولج، ويولج",7,0.28,false
+21-58,21,"لقمان 32","فاطر 4",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+21-59,21,"السجدة 2","القصص 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-60,21,"السجدة 3","الأعراف 53، يونس 2، هود 6، الفرقان 58، الحديد 3",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.042,false
+21-61,21,"السجدة 3","الأنعام 69، الأنعام 50",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.083,false
+21-62,21,"السجدة 4","المعارج 3",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.08,false
+21-63,21,"السجدة 5","التغابن 17",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-64,21,"السجدة 8","النحل 77، الملك 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-65,21,"السجدة 19","سبأ 41",weak,not_recommended_by_automatic_filter,"كانوا",1,0,"",1,0.042,false
+21-66,21,"السجدة 19","الحج 21",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-67,21,"السجدة 21","الكهف 56",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-68,21,"السجدة 23","الأنبياء 72، القصص 40",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.043,false
+21-69,21,"السجدة 24","يونس 92، النحل 123، الجاثية 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-70,21,"السجدة 25","الأنعام 5، الإسراء 16، طه 127، يس 30، ص 2",weak,not_recommended_by_automatic_filter,"كانوا",1,0,"",1,0.045,false
+21-71,21,"السجدة 27","يونس 47، الأنبياء 37، النمل 70، سبأ 28، يس 47، الملك 24",weak,not_recommended_by_automatic_filter,"الارض",1,0,"",1,0.042,false
+21-72,21,"الأحزاب 5","الإسراء 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-73,21,"الأحزاب 11","الأنفال 48",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-74,21,"الأحزاب 11","الأحزاب 21",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-75,21,"الأحزاب 20","الممتحنة 3، الممتحنة 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-76,21,"الأحزاب 25","الحشر 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-77,21,"الأحزاب 27","الأحزاب 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-78,21,"الأحزاب 27","الأحزاب 58",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+21-79,21,"الأحزاب 29","الأحزاب 31",needs_review,manual_review,"ورسوله",1,0,"منكن",2,0.08,false
+22-0,22,"الأحزاب 31","الأحزاب 29",needs_review,manual_review,"منكن",1,0,"منكن",2,0.08,false
+22-1,22,"الأحزاب 36","الأحزاب 49",weak,not_recommended_by_automatic_filter,"اذا",1,0,"",3,0.075,false
+22-2,22,"الأحزاب 37","الأحزاب 61، غافر 84، الفتح 22",weak,not_recommended_by_automatic_filter,"فلما",1,0,"",1,0.019,false
+22-3,22,"الأحزاب 41","الفتح 8",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-4,22,"الأحزاب 44","الفتح 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-5,22,"الأحزاب 47","الفرقان 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-6,22,"الأحزاب 52","النور 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-7,22,"الأحزاب 53","النساء 148",weak,not_recommended_by_automatic_filter,"لا",1,0,"",4,0.065,false
+22-8,22,"الأحزاب 57","النساء 111",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.043,false
+22-9,22,"الأحزاب 58","الأحزاب 27",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-10,22,"سبأ 1","الحديد 3",weak,not_recommended_by_automatic_filter,"وهو",1,0,"",1,0.045,false
+22-11,22,"سبأ 2","يونس 60",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.031,false
+22-12,22,"سبأ 4","الحج 50، سبأ 37",strong_candidate,recommended_candidate,"لهم مغفرة ورزق كريم",4,4,"ورزق",7,0.636,false
+22-13,22,"سبأ 9","النمل 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-14,22,"سبأ 10","المؤمنون 50",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-15,22,"سبأ 20","الصافات 29",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-16,22,"سبأ 22","طه 108",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.061,false
+22-17,22,"سبأ 28","يونس 47، الأنبياء 37، النمل 70، السجدة 27، يس 47، الملك 24",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.043,false
+22-18,22,"سبأ 29","الأعراف 33، يونس 48، النحل 60",strong_candidate,recommended_candidate,"ويقولون متي هذا الوعد ان كنتم صدقين",7,6,"متي، الوعد",7,1,false
+22-19,22,"سبأ 32","يونس 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-20,22,"سبأ 33","الزخرف 22، الزخرف 23",weak,not_recommended_by_automatic_filter,"بل",1,0,"",1,0.024,false
+22-21,22,"سبأ 35","الرعد 25، الإسراء 29، القصص 81، العنكبوت 61، الروم 36، سبأ 38، الزمر 51، الشورى 11",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.05,false
+22-22,22,"سبأ 37","الحج 50، سبأ 4",weak,not_recommended_by_automatic_filter,"لهم",1,0,"",1,0.033,false
+22-23,22,"سبأ 41","المائدة 75، الأنعام 70، الأعراف 187، يونس 48، يونس 105، الرعد 15، طه 88، الأنبياء 65، الفرقان 2، الفرقان 54",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.028,false
+22-24,22,"سبأ 41","السجدة 19",weak,not_recommended_by_automatic_filter,"كانوا",1,0,"",1,0.042,false
+22-25,22,"سبأ 42","القصص 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-26,22,"سبأ 42","الأنفال 30، يونس 14، مريم 72، الحج 71، لقمان 6، الجاثية 24، الأحقاف 6",weak,not_recommended_by_automatic_filter,"عذاب",1,0,"",1,0.029,false
+22-27,22,"سبأ 44","الزمر 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-28,22,"فاطر 3","آل عمران 183، الحج 41، العنكبوت 17، فاطر 24",weak,not_recommended_by_automatic_filter,"الله",1,0,"",3,0.07,false
+22-29,22,"فاطر 4","لقمان 32",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.031,false
+22-30,22,"فاطر 8","الروم 47",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.026,false
+22-31,22,"فاطر 10","الحج 4، غافر 66",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.063,false
+22-32,22,"فاطر 10","فصلت 46",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+22-33,22,"فاطر 11","النحل 13",weak,not_recommended_by_automatic_filter,"وما",1,0,"",4,0.118,false
+22-34,22,"فاطر 12","الحج 60، لقمان 28، الحديد 5",weak,not_recommended_by_automatic_filter,"ومن",1,0,"",1,0.024,false
+22-35,22,"فاطر 17","الأنعام 163، الإسراء 14، الزمر 6",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.027,false
+22-36,22,"فاطر 24","آل عمران 183، الحج 41، العنكبوت 17، فاطر 3",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.054,false
+22-37,22,"فاطر 26","الحج 62، الزمر 20",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.043,false
+22-38,22,"فاطر 28","الرعد 21، إبراهيم 30",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.074,false
+22-39,22,"فاطر 29","النساء 172، النور 37، الشورى 25",needs_review,manual_review,"الله",1,0,"تجرة",3,0.094,false
+22-40,22,"فاطر 32","الكهف 30، الحج 22",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.067,false
+22-41,22,"فاطر 38","الأنعام 164، يونس 13",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.028,false
+22-42,22,"فاطر 38","الروم 43",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.087,false
+22-43,22,"فاطر 39","الأحقاف 3",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.03,false
+22-44,22,"فاطر 41","الأنعام 108، النحل 37، النور 52",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.053,false
+22-45,22,"فاطر 43","الروم 8، غافر 20، غافر 81",weak,not_recommended_by_automatic_filter,"في",1,0,"",3,0.075,false
+22-46,22,"فاطر 44","النحل 60",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+22-47,22,"يس 9","البقرة 5",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+22-48,22,"يس 19","القصص 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-0,23,"يس 28","يس 48، يس 52",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.05,false
+23-1,23,"يس 30","الأنعام 5، الإسراء 16، طه 127، السجدة 25، ص 2",needs_review,manual_review,"كانوا به يستهزءون",3,13,"",5,0.278,false
+23-2,23,"يس 31","يس 52",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.048,false
+23-3,23,"يس 45","الأنعام 3",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.045,false
+23-4,23,"يس 46","مريم 72، العنكبوت 11، الأحقاف 10",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+23-5,23,"يس 47","يونس 47، الأنبياء 37، النمل 70، السجدة 27، سبأ 28، الملك 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+23-6,23,"يس 50","الزمر 67",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-7,23,"يس 62","الطور 13، الرحمن 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-8,23,"يس 75","البقرة 76، هود 4، النحل 22، التغابن 3",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.125,false
+23-9,23,"يس 75","يونس 64",weak,not_recommended_by_automatic_filter,"لا",1,0,"",2,0.1,false
+23-10,23,"يس 76","النحل 3",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-11,23,"الصافات 26","الصافات 49، القلم 29",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-12,23,"الصافات 15","الإسراء 97، الإسراء 48، المؤمنون 81، النمل 66، الصافات 52، الواقعة 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-13,23,"الصافات 29","سبأ 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-14,23,"الصافات 42، الصافات 43","الواقعة 11، الواقعة 12",strong_candidate,recommended_candidate,"في جنت النعيم",3,4,"النعيم",3,0.375,false
+23-15,23,"الصافات 46","الواقعة 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-16,23,"الصافات 39، الصافات 40","الصافات 73، الصافات 74، الصافات 127، الصافات 128، الصافات 159، الصافات 160",strong_candidate,recommended_candidate,"الا عباد الله المخلصين",4,4,"المخلصين، عباد",4,0.286,false
+23-17,23,"الصافات 52","الإسراء 97، الإسراء 48، المؤمنون 81، النمل 66، الصافات 15، الواقعة 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-18,23,"الصافات 58","الدخان 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-19,23,"الصافات 75","الأنبياء 75، الصافات 114",weak,not_recommended_by_automatic_filter,"ولقد",1,0,"",1,0.111,false
+23-20,23,"الصافات 84","الشعراء 69",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-21,23,"الصافات 97","الأنبياء 69",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-22,23,"الصافات 99","الشعراء 82",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-23,23,"الصافات 101","القصص 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-24,23,"الصافات 114","الأنبياء 75، الصافات 75",weak,not_recommended_by_automatic_filter,"ولقد",1,0,"",1,0.111,false
+23-25,23,"الصافات 125","الشعراء 25، الدخان 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-26,23,"الصافات 148","الطور 38",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-27,23,"ص 3","ق 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-28,23,"ص 8","الطور 36",weak,not_recommended_by_automatic_filter,"بل",1,0,"",1,0.053,false
+23-29,23,"ص 13","ق 13",weak,not_recommended_by_automatic_filter,"لوط",1,0,"",1,0.1,false
+23-30,23,"ص 24","ص 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-31,23,"ص 40","الأنبياء 82",weak,not_recommended_by_automatic_filter,"له",1,0,"",1,0.059,false
+23-32,23,"ص 42","الأنبياء 83",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-33,23,"ص 60","الأعراف 37",weak,not_recommended_by_automatic_filter,"قالوا",1,0,"",1,0.024,false
+23-34,23,"ص 70","الحجر 27",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-35,23,"ص 73","البقرة 33، الأعراف 10، الحجر 30، الإسراء 60، الكهف 49، طه 115",strong_candidate,recommended_candidate,"فسجد الملئكة كلهم اجمعون",4,2,"فسجد، كلهم، اجمعون",4,1,false
+23-36,23,"ص 78","الأعراف 13، الحجر 35",strong_candidate,recommended_candidate,"الي يوم الدين",3,2,"",5,0.714,false
+23-37,23,"ص 79","الأعراف 14، الحجر 36",strong_candidate,recommended_candidate,"قال رب فانظرني الي يوم يبعثون",6,2,"فانظرني، يبعثون",6,1,false
+23-38,23,"ص 84","الأعراف 17، هود 118",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-39,23,"ص 85","الفرقان 56",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-40,23,"الزمر 1","الزمر 10",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.038,false
+23-41,23,"الزمر 2","الشورى 5",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.036,false
+23-42,23,"الزمر 5","الأعراف 188",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.022,false
+23-43,23,"الزمر 6","الأنعام 163، الإسراء 14، فاطر 17",weak,not_recommended_by_automatic_filter,"له",1,0,"",2,0.051,false
+23-44,23,"الزمر 6","الأنعام 163",weak,not_recommended_by_automatic_filter,"له",1,0,"",2,0.051,false
+23-45,23,"الزمر 7","يونس 11، الروم 32، الزمر 48",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.021,false
+23-46,23,"الزمر 9","النحل 29",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-47,23,"الزمر 12","الأنعام 14، يونس 14",strong_candidate,recommended_candidate,"اكون اول",2,2,"اكون",2,0.087,false
+23-48,23,"الزمر 14","الشورى 44",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.091,false
+23-49,23,"الزمر 20","الحديد 19",strong_candidate,recommended_candidate,"ربهم لهم",2,4,"",2,0.061,false
+23-50,23,"الزمر 20","الحج 62، فاطر 26",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.071,false
+23-51,23,"الزمر 22","الرعد 32، الزمر 35، غافر 32",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+23-52,23,"ص 25","القلم 32",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-53,23,"الزمر 24","سبأ 44",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+23-54,23,"الزمر 26","الروم 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-0,24,"الزمر 31","العنكبوت 67",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-1,24,"الزمر 34","النحل 95، النحل 96، العنكبوت 6",weak,not_recommended_by_automatic_filter,"عند",1,0,"",1,0.048,false
+24-2,24,"الزمر 35","الرعد 32، الزمر 22، غافر 32",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.036,false
+24-3,24,"الزمر 37","العنكبوت 60، لقمان 24، الزخرف 8، الزخرف 86",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.095,false
+24-4,24,"الزمر 37","يوسف 66، إبراهيم 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.065,false
+24-5,24,"الزمر 38","الأنعام 134، هود 92",weak,not_recommended_by_automatic_filter,"ما",1,0,"",2,0.061,false
+24-6,24,"الزمر 40","يونس 107",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+24-7,24,"الزمر 40","النساء 104، المائدة 47",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+24-8,24,"الزمر 46","المائدة 35، الرعد 17",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.034,false
+24-9,24,"الزمر 47","النحل 33، الزمر 50، الجاثية 32",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.071,false
+24-10,24,"الزمر 48","يونس 11، الروم 32، الزمر 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-11,24,"الزمر 50","النحل 33، الزمر 47، الجاثية 32",needs_review,manual_review,"الذين من قبلهم",3,24,"",4,0.138,false
+24-12,24,"الزمر 51","الرعد 25، الإسراء 29، القصص 81، العنكبوت 61، الروم 36، سبأ 35، سبأ 38، الشورى 11",weak,not_recommended_by_automatic_filter,"ما",1,0,"",3,0.097,false
+24-13,24,"الزمر 62","الشورى 11",strong_candidate,recommended_candidate,"شيء وهو",2,8,"",2,0.087,false
+24-14,24,"الزمر 66","الأنعام 90",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+24-15,24,"الزمر 67","يونس 65، الحج 17، النمل 86",needs_review,manual_review,"يوم القيمة",2,60,"",3,0.094,false
+24-16,24,"الزمر 67","يس 50",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-17,24,"الزمر 69","آل عمران 24، إبراهيم 50",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-18,24,"الزمر 69","البقرة 280، آل عمران 160، النحل 110",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-19,24,"الزمر 70","الأنعام 129، الأعراف 34",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.063,false
+24-20,24,"الزمر 70","الزمر 72",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-21,24,"الزمر 71","النحل 28، غافر 75",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.039,false
+24-22,24,"غافر 5","يونس 32",weak,not_recommended_by_automatic_filter,"الحق",1,0,"",1,0.033,false
+24-23,24,"غافر 6","الشورى 4",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-24,24,"غافر 7","الرعد 22",weak,not_recommended_by_automatic_filter,"ربهم",1,0,"",1,0.023,false
+24-25,24,"غافر 14","النحل 1",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.063,false
+24-26,24,"غافر 16","الجاثية 21",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-27,24,"غافر 20","الروم 8، فاطر 43، غافر 81",weak,not_recommended_by_automatic_filter,"بالحق",1,0,"",3,0.088,false
+24-28,24,"غافر 21","التغابن 5",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.059,false
+24-29,24,"غافر 22","هود 95، الزخرف 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-30,24,"غافر 24","يونس 75، القصص 47",needs_review,manual_review,"الي فرعون",2,13,"",2,0.105,false
+24-31,24,"غافر 30","التوبة 69، إبراهيم 8",weak,not_recommended_by_automatic_filter,"وقال",1,0,"",1,0.045,false
+24-32,24,"غافر 32","الرعد 32، الزمر 22، الزمر 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-33,24,"غافر 34","غافر 55",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.027,false
+24-34,24,"غافر 36","القصص 37",weak,not_recommended_by_automatic_filter,"وقال",1,0,"",1,0.038,false
+24-35,24,"غافر 39","آل عمران 194، النساء 123، النحل 96",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-36,24,"غافر 46","إبراهيم 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-37,24,"غافر 51","الروم 56",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.036,false
+24-38,24,"غافر 54","الروم 59، غافر 76",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-39,24,"غافر 58","الحج 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-40,24,"غافر 58","هود 16، يوسف 111",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.037,false
+24-41,24,"غافر 60","البقرة 242، يونس 59، النمل 72",weak,not_recommended_by_automatic_filter,"لكم",1,0,"",1,0.053,false
+24-42,24,"غافر 60","يونس 66، النمل 85، القصص 72",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.065,false
+24-43,24,"غافر 61","الأنعام 101",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-44,24,"غافر 63","التغابن 2",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-45,24,"غافر 65","الأنعام 55",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-46,24,"غافر 66","الحج 4، فاطر 10",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.036,false
+24-47,24,"غافر 73","الشعراء 92",strong_candidate,recommended_candidate,"لهم اين ما كنتم",4,2,"",4,0.444,false
+24-48,24,"غافر 75","النحل 28، الزمر 71",needs_review,manual_review,"بما كنتم",2,29,"",2,0.074,false
+24-49,24,"غافر 76","يونس 45، الرعد 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-50,24,"غافر 76","الروم 59، غافر 54",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-51,24,"غافر 77","الرعد 37، الروم 46",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.033,false
+24-52,24,"غافر 79","المؤمنون 21",strong_candidate,recommended_candidate,"ومنها تاكلون",2,4,"ومنها",4,0.211,false
+24-53,24,"غافر 81","الروم 8، فاطر 43، غافر 20",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.037,false
+24-54,24,"غافر 84","الأحزاب 61، الأحزاب 37، الفتح 22",weak,not_recommended_by_automatic_filter,"فلما",1,0,"",1,0.019,false
+24-55,24,"غافر 84","الفتح 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-56,24,"فصلت 5","الكهف 109",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-57,24,"فصلت 7","الانشقاق 24، التين 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-58,24,"فصلت 13","المؤمنون 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-59,24,"فصلت 15","القمر 18",weak,not_recommended_by_automatic_filter,"عاد",1,0,"",1,0.036,false
+24-60,24,"فصلت 17","النمل 52",weak,not_recommended_by_automatic_filter,"بما",1,0,"",1,0.042,false
+24-61,24,"فصلت 24","الأحقاف 17",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.028,false
+24-62,24,"فصلت 29","الأحقاف 12",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+24-63,24,"فصلت 32","النساء 124",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+24-64,24,"فصلت 33","المؤمنون 95",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-65,24,"فصلت 35","الأعراف 199",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+24-66,24,"فصلت 44","يونس 18، هود 109، الشورى 13",weak,not_recommended_by_automatic_filter,"قل",1,0,"",4,0.08,false
+24-67,24,"فصلت 45","الجاثية 14",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-0,25,"فصلت 46","فاطر 10",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.03,false
+25-1,25,"فصلت 49","يونس 20، الروم 35",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.04,false
+25-2,25,"فصلت 49","هود 9",weak,not_recommended_by_automatic_filter,"الانسن",1,0,"",1,0.048,false
+25-3,25,"فصلت 49","الكهف 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-4,25,"فصلت 50","الإسراء 82",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.024,false
+25-5,25,"فصلت 51","البقرة 175، الحج 52",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.045,false
+25-6,25,"فصلت 51","الأحقاف 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-7,25,"الشورى 4","غافر 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-8,25,"الشورى 4","مريم 89",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-9,25,"الشورى 5","الزمر 2",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.036,false
+25-10,25,"الشورى 6","الشورى 51",weak,not_recommended_by_automatic_filter,"من",1,0,"",3,0.103,false
+25-11,25,"الشورى 7","المائدة 47، النحل 92",weak,not_recommended_by_automatic_filter,"ومن",1,0,"",2,0.063,false
+25-12,25,"الشورى 10","النحل 71",weak,not_recommended_by_automatic_filter,"فيه",1,0,"",2,0.061,false
+25-13,25,"الشورى 11","الرعد 25، الإسراء 29، القصص 81، العنكبوت 61، الروم 36، سبأ 35، سبأ 38، الزمر 51",needs_review,manual_review,"السموت والارض",2,133,"",3,0.107,false
+25-14,25,"الشورى 11","الزمر 62",strong_candidate,recommended_candidate,"شيء وهو",2,8,"",2,0.087,false
+25-15,25,"الشورى 13","يونس 18، هود 109، فصلت 44",weak,not_recommended_by_automatic_filter,"من",1,0,"",4,0.078,false
+25-16,25,"الشورى 14","هود 111",weak,not_recommended_by_automatic_filter,"ربك",1,0,"",2,0.057,false
+25-17,25,"الشورى 25","النساء 172، النور 37، فاطر 29",weak,not_recommended_by_automatic_filter,"عن",1,0,"",1,0.037,false
+25-18,25,"الشورى 28","الروم 21",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.033,false
+25-19,25,"الشورى 35","القصص 59",weak,not_recommended_by_automatic_filter,"في",1,0,"",2,0.08,false
+25-20,25,"الشورى 36","النجم 31",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.033,false
+25-21,25,"الشورى 44","الزمر 14",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.091,false
+25-22,25,"الشورى 47","الروم 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-23,25,"الزخرف 2","يوسف 1",weak,not_recommended_by_automatic_filter,"المبين",1,0,"",1,0.167,false
+25-24,25,"الزخرف 8","العنكبوت 60، لقمان 24، الزمر 37، الزخرف 86",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-25,25,"الزخرف 9","طه 52",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-26,25,"الزخرف 16","النحل 57",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-27,25,"الزخرف 19","الأنعام 115، يونس 65",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-28,25,"الزخرف 22","سبأ 33، الزخرف 23",strong_candidate,recommended_candidate,"انا وجدنا ءاباءنا علي امة وانا علي ءاثرهم",8,2,"ءاثرهم، ءاباءنا",7,0.318,false
+25-29,25,"الزخرف 25","الأنعام 73",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-30,25,"الزخرف 28","الأنبياء 43",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-31,25,"الزخرف 39","يونس 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-32,25,"الزخرف 45","هود 95، غافر 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-33,25,"الزخرف 49","الأعراف 134",strong_candidate,recommended_candidate,"ادع لنا ربك بما عهد عندك",6,2,"ادع، عندك، عهد",6,0.231,false
+25-34,25,"الزخرف 63","آل عمران 50، مريم 35",strong_candidate,recommended_candidate,"لكم بعض الذي",3,3,"",6,0.207,false
+25-35,25,"الزخرف 64","مريم 36",strong_candidate,recommended_candidate,"ربي وربكم فاعبدوه هذا صرط مستقيم",6,3,"فاعبدوه، وربكم",7,0.7,false
+25-36,25,"الزخرف 64","هود 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-37,25,"الزخرف 65","الشعراء 201",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-38,25,"الزخرف 71","الأعراف 42",needs_review,manual_review,"فيها خلدون",2,19,"",2,0.071,false
+25-39,25,"الزخرف 77","المؤمنون 69",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-40,25,"الزخرف 82","الطور 44، المعارج 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-41,25,"الزخرف 86","العنكبوت 60، لقمان 24، الزمر 37، الزخرف 8",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.043,false
+25-42,25,"الدخان 6","الشعراء 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-43,25,"الدخان 7","الشعراء 25، الصافات 125",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-44,25,"الدخان 27","الشعراء 58",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-45,25,"الدخان 34","الصافات 58",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-46,25,"الدخان 37","الأنبياء 15",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-47,25,"الدخان 40","الطور 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-48,25,"الدخان 53","الطور 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-49,25,"الدخان 56","التوبة 71، يونس 63، الحديد 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-50,25,"الدخان 57","مريم 96",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-51,25,"الجاثية 4","البقرة 163، النحل 64، العنكبوت 62",weak,not_recommended_by_automatic_filter,"وما",1,0,"",2,0.095,false
+25-52,25,"الجاثية 7","لقمان 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-53,25,"الجاثية 8","لقمان 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-54,25,"الجاثية 14","فصلت 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-55,25,"الجاثية 16","يونس 92، النحل 123، السجدة 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.038,false
+25-56,25,"الجاثية 20","العنكبوت 3، محمد 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-57,25,"الجاثية 21","غافر 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-58,25,"الجاثية 22","الفرقان 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-59,25,"الجاثية 23","الأنعام 28، المؤمنون 36",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.029,false
+25-60,25,"الجاثية 24","الأنفال 30، يونس 14، مريم 72، الحج 71، لقمان 6، سبأ 42، الأحقاف 6",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.037,false
+25-61,25,"الجاثية 26","الروم 13، الروم 54، الروم 11",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.065,false
+25-62,25,"الجاثية 30","المؤمنون 104، المؤمنون 65",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+25-63,25,"الجاثية 32","النحل 33، الزمر 47، الزمر 50",weak,not_recommended_by_automatic_filter,"ان",1,0,"",4,0.105,false
+26-0,26,"الأحقاف 3","فاطر 39",weak,not_recommended_by_automatic_filter,"الا",1,0,"",1,0.03,false
+26-1,26,"الأحقاف 6","الأنفال 30، يونس 14، مريم 72، الحج 71، لقمان 6، سبأ 42، الجاثية 24",weak,not_recommended_by_automatic_filter,"لهم",1,0,"",1,0.043,false
+26-2,26,"الأحقاف 9","فصلت 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-3,26,"الأحقاف 10","مريم 72، العنكبوت 11، يس 46",weak,not_recommended_by_automatic_filter,"الظلمين",1,0,"",1,0.036,false
+26-4,26,"الأحقاف 12","فصلت 29",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",1,0.036,false
+26-5,26,"الأحقاف 14","النمل 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-6,26,"الأحقاف 14","العنكبوت 7، لقمان 13",needs_review,manual_review,"كانوا يعملون",2,35,"",2,0.105,false
+26-7,26,"الأحقاف 17","فصلت 24",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.028,false
+26-8,26,"الأحقاف 18","الأنعام 131",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-9,26,"الأحقاف 19","الأحقاف 33",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-10,26,"الأحقاف 20","هود 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-11,26,"الأحقاف 21","الأعراف 69، يونس 77",weak,not_recommended_by_automatic_filter,"اذ",1,0,"",3,0.064,false
+26-12,26,"الأحقاف 22","الملك 25",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.056,false
+26-13,26,"الأحقاف 32","الإسراء 98",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-14,26,"محمد 15","الأنعام 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-15,26,"محمد 22","النساء 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-16,26,"محمد 28","العنكبوت 3، الجاثية 20",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.053,false
+26-17,26,"محمد 35","الأنعام 69، الأنعام 31، العنكبوت 63، الحديد 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-18,26,"الفتح 1","الفتح 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-19,26,"الفتح 4","البقرة 270، الأنفال 28، التحريم 7",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.033,false
+26-20,26,"الفتح 7","الأحزاب 44",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-21,26,"الفتح 8","الأحزاب 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-22,26,"الفتح 16","النور 60",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.042,false
+26-23,26,"الفتح 22","الأحزاب 61، الأحزاب 37، غافر 84",weak,not_recommended_by_automatic_filter,"لا",1,0,"",1,0.019,false
+26-24,26,"الفتح 25","التوبة 39، التوبة 25",needs_review,manual_review,"عذابا اليما",2,13,"",2,0.04,false
+26-25,26,"الفتح 27","التوبة 32، الصف 8",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.053,false
+26-26,26,"الحجرات 14","التوبة 43، التوبة 80، التوبة 87، التوبة 40",needs_review,manual_review,"ان الله",2,257,"",5,0.088,false
+26-27,26,"ق 1","ص 3",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-28,26,"ق 6","الحجر 18",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.056,false
+26-29,26,"ق 11، ق 12","الحج 41، الحج 42، ص 11، ص 12",strong_candidate,recommended_candidate,"كذبت قبلهم قوم نوح",4,5,"وثمود",5,0.139,false
+26-30,26,"ق 13","ص 13",weak,not_recommended_by_automatic_filter,"لوط",1,0,"",1,0.1,false
+26-31,26,"ق 16","المعارج 36",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-32,26,"ق 30","الشعراء 89",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.077,false
+26-33,26,"ق 38","طه 129",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.05,false
+26-34,26,"ق 39","الطور 48",strong_candidate,recommended_candidate,"وسبح بحمد ربك",3,4,"وسبح، بحمد",3,0.167,false
+26-35,26,"ق 42","الحجر 22",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-36,26,"الذاريات 4","المرسلات 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+26-37,26,"الذاريات 18","المعارج 23",weak,not_recommended_by_automatic_filter,"هم",1,0,"",1,0.143,false
+26-38,26,"الذاريات 24","الحجر 51",strong_candidate,recommended_candidate,"ضيف ابرهيم",2,2,"ضيف",2,0.25,false
+26-39,26,"الذاريات 27","هود 69",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.053,false
+27-0,27,"الذاريات 38","الذاريات 51",weak,not_recommended_by_automatic_filter,"مبين",1,0,"",1,0.056,false
+27-1,27,"الذاريات 39","القصص 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-2,27,"الذاريات 58","الطور 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-3,27,"الطور 13","يس 62، الرحمن 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-4,27,"الطور 18","الحاقة 23، المرسلات 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-5,27,"الطور 19","الدخان 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-6,27,"الطور 19","الرحمن 53، الرحمن 75، الواقعة 15",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-7,27,"الطور 23","الواقعة 16، الواقعة 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-8,27,"الطور 28","القلم 1",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-9,27,"الطور 36","ص 8",weak,not_recommended_by_automatic_filter,"بل",1,0,"",1,0.053,false
+27-10,27,"الطور 38","الصافات 148",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-11,27,"الطور 39، الطور 40","القلم 45، القلم 46",strong_candidate,recommended_candidate,"ام تسلهم اجرا فهم من مغرم مثقلون",7,2,"مغرم، مثقلون، تسلهم",7,0.438,false
+27-12,27,"الطور 44","الزخرف 82، المعارج 41",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-13,27,"الطور 45","الدخان 40",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-14,27,"الطور 47","القلم 47، الإنسان 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-15,27,"الطور 48","ق 39",strong_candidate,recommended_candidate,"وسبح بحمد ربك",3,4,"وسبح، بحمد",3,0.167,false
+27-16,27,"النجم 22","الأعراف 70، يوسف 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-17,27,"النجم 31","الشورى 36",weak,not_recommended_by_automatic_filter,"وما",1,0,"",1,0.033,false
+27-18,27,"القمر 6","المعارج 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-19,27,"القمر 18","فصلت 15",weak,not_recommended_by_automatic_filter,"عاد",1,0,"",1,0.036,false
+27-20,27,"القمر 19","الحاقة 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-21,27,"الرحمن 42","يس 62، الطور 13",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-22,27,"الواقعة 11، الواقعة 12","الصافات 42، الصافات 43",strong_candidate,recommended_candidate,"في جنت النعيم",3,4,"النعيم",3,0.375,false
+27-23,27,"الواقعة 18","الصافات 46",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-24,27,"الواقعة 24","مريم 61، النبأ 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-25,27,"الواقعة 46","الإسراء 97، الإسراء 48، المؤمنون 81، النمل 66، الصافات 15، الصافات 52",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.033,false
+27-26,27,"الواقعة 59، الواقعة 60","المعارج 40",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-27,27,"الواقعة 96","المجادلة 22، الممتحنة 13، الصف 14، المنافقون 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-28,27,"الحديد 3","الأعراف 53، يونس 2، هود 6، الفرقان 58، السجدة 3",weak,not_recommended_by_automatic_filter,"هو",1,0,"",1,0.042,false
+27-29,27,"الحديد 3","سبأ 1",weak,not_recommended_by_automatic_filter,"وهو",1,0,"",1,0.045,false
+27-30,27,"الحديد 5","الحج 60، لقمان 28، فاطر 12",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.045,false
+27-31,27,"الحديد 10","البقرة 244",needs_review,manual_review,"في سبيل الله",3,44,"وقتلوا",4,0.108,false
+27-32,27,"الحديد 11","التوبة 71، يونس 63، الدخان 56",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.03,false
+27-33,27,"الحديد 11","التحريم 7",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-34,27,"الحديد 19","الأنعام 69، الأنعام 31، العنكبوت 63، محمد 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-35,27,"الحديد 19","الزمر 20",strong_candidate,recommended_candidate,"ربهم لهم",2,4,"",2,0.061,false
+27-36,27,"الحديد 22","لقمان 17",strong_candidate,recommended_candidate,"ان ذلك",2,9,"",5,0.172,false
+27-37,27,"الحديد 23","النساء 36",needs_review,manual_review,"لا يحب",2,23,"",3,0.073,false
+27-38,27,"الحديد 25","العنكبوت 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+27-39,27,"الحديد 26","المائدة 45",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-0,28,"المجادلة 1","المجادلة 2",weak,not_recommended_by_automatic_filter,"الله",1,0,"",3,0.088,false
+28-1,28,"المجادلة 4","المجادلة 19",weak,not_recommended_by_automatic_filter,"ان",1,0,"",2,0.059,false
+28-2,28,"المجادلة 5","المجادلة 17",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.067,false
+28-3,28,"المجادلة 13","الممتحنة 12",weak,not_recommended_by_automatic_filter,"ان",1,0,"",3,0.058,false
+28-4,28,"المجادلة 14","الطلاق 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-5,28,"المجادلة 15","المنافقون 1",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.042,false
+28-6,28,"المجادلة 16","آل عمران 9، آل عمران 115",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.048,false
+28-7,28,"المجادلة 22","الواقعة 96، الممتحنة 13، الصف 14، المنافقون 11",weak,not_recommended_by_automatic_filter,"لا",1,0,"",4,0.07,false
+28-8,28,"الحشر 1","الأحزاب 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-9,28,"الحشر 8","التغابن 15",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-10,28,"الممتحنة 3","الأحزاب 20، الممتحنة 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-11,28,"الممتحنة 5","الأحزاب 20، الممتحنة 3",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-12,28,"الممتحنة 13","الواقعة 96، المجادلة 22، الصف 14، المنافقون 11",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",6,0.154,false
+28-13,28,"الصف 4","البقرة 53، المائدة 19",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.029,false
+28-14,28,"الصف 6","البقرة 113، الأنعام 20، الأنعام 92، هود 17، العنكبوت 67",weak,not_recommended_by_automatic_filter,"قال",1,0,"",1,0.019,false
+28-15,28,"الصف 7","التوبة 31",weak,not_recommended_by_automatic_filter,"الله",1,0,"",2,0.056,false
+28-16,28,"الصف 8","التوبة 32، الفتح 27",strong_candidate,recommended_candidate,"نوره ولو كره الكفرون",4,2,"نوره، بافوههم، نور، كره",8,0.5,false
+28-17,28,"الصف 13","آل عمران 51، المائدة 110",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.063,false
+28-18,28,"الصف 14","الواقعة 96، المجادلة 22، الممتحنة 13، المنافقون 11",needs_review,manual_review,"يايها الذين ءامنوا",3,89,"",6,0.154,false
+28-19,28,"الجمعة 1","البقرة 128، البقرة 150، آل عمران 163",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.025,false
+28-20,28,"الجمعة 6","البقرة 94",strong_candidate,recommended_candidate,"من دون الناس فتمنوا الموت ان كنتم صدقين",8,2,"فتمنوا",9,0.391,false
+28-21,28,"المنافقون 2","التوبة 86، التوبة 92",weak,not_recommended_by_automatic_filter,"ما",1,0,"",1,0.031,false
+28-22,28,"المنافقون 11","الواقعة 96، المجادلة 22، الممتحنة 13، الصف 14",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.019,false
+28-23,28,"التغابن 2","غافر 63",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-24,28,"التغابن 3","البقرة 76، هود 4، النحل 22، يس 75",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-25,28,"التغابن 5","غافر 21",weak,not_recommended_by_automatic_filter,"الذين",1,0,"",2,0.059,false
+28-26,28,"التغابن 11","المائدة 91",weak,not_recommended_by_automatic_filter,"الله",1,0,"",1,0.029,false
+28-27,28,"التغابن 17","السجدة 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-28,28,"الطلاق 1","البقرة 230، البقرة 231",strong_candidate,recommended_candidate,"وتلك حدود الله",3,3,"",6,0.113,false
+28-29,28,"التحريم 7","الحديد 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+28-30,28,"التحريم 7","البقرة 270، الأنفال 28، الفتح 4",weak,not_recommended_by_automatic_filter,"انما",1,0,"",1,0.05,false
+28-31,28,"التحريم 8","التوبة 72",needs_review,manual_review,"جنت تجري من تحتها الانهر",5,26,"",6,0.105,false
+28-32,28,"التحريم 11","الأنبياء 90",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.027,false
+29-0,29,"الملك 4","فصلت 11",weak,not_recommended_by_automatic_filter,"ثم",1,0,"",1,0.042,false
+29-1,29,"الملك 22","النحل 77، السجدة 8",weak,not_recommended_by_automatic_filter,"علي",1,0,"",1,0.036,false
+29-2,29,"الملك 23","المؤمنون 78",strong_candidate,recommended_candidate,"لكم السمع والابصر والافدة قليلا ما تشكرون",7,3,"والافدة، والابصر",8,0.571,false
+29-3,29,"الملك 24","يونس 47، الأنبياء 37، النمل 70، السجدة 27، سبأ 28، يس 47",weak,not_recommended_by_automatic_filter,"في",1,0,"",1,0.067,false
+29-4,29,"الملك 25","الأحقاف 22",weak,not_recommended_by_automatic_filter,"ان",1,0,"",1,0.056,false
+29-5,29,"القلم 1","الطور 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-6,29,"القلم 29","الصافات 49، الصافات 26",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-7,29,"القلم 32","ص 25",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-8,29,"القلم 42","المعارج 43",weak,not_recommended_by_automatic_filter,"يوم",1,0,"",2,0.125,false
+29-9,29,"القلم 45","الطور 39",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-10,29,"القلم 47","الطور 47، الإنسان 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-11,29,"الحاقة 6","القمر 19",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-12,29,"الحاقة 18","الانشقاق 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-13,29,"الحاقة 20","القارعة 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-14,29,"الحاقة 21، الحاقة 22","الغاشية 9، الغاشية 10",strong_candidate,recommended_candidate,"راضية في جنة عالية",4,0,"عالية، راضية",4,0.571,false
+29-15,29,"الحاقة 23","الطور 18، المرسلات 42",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-16,29,"الحاقة 24","الانشقاق 9",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-17,29,"الحاقة 33، الحاقة 34","الماعون 2، الماعون 3",strong_candidate,recommended_candidate,"ولا يحض علي طعام المسكين",5,2,"يحض، المسكين",5,0.333,false
+29-18,29,"الحاقة 39، الحاقة 40","التكوير 18، التكوير 19",strong_candidate,recommended_candidate,"انه لقول رسول كريم",4,2,"لقول",4,0.4,false
+29-19,29,"المعارج 3","السجدة 4",weak,not_recommended_by_automatic_filter,"من",1,0,"",2,0.08,false
+29-20,29,"المعارج 11","عبس 35",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-21,29,"المعارج 23","الذاريات 18",weak,not_recommended_by_automatic_filter,"هم",1,0,"",1,0.143,false
+29-22,29,"المعارج 36","ق 16",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-23,29,"المعارج 41","الزخرف 82، الطور 44",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-24,29,"المعارج 42","القمر 6",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-25,29,"نوح 10، نوح 11","هود 51",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-26,29,"الجن 19","الكهف 37",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-27,29,"الجن 23","مريم 74",weak,not_recommended_by_automatic_filter,"من",1,0,"",1,0.043,false
+29-28,29,"الجن 24","الأنبياء 108",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-29,29,"المزمل 7","الإنسان 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-30,29,"المزمل 18","الإنسان 28",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-31,29,"المدثر 53","عبس 10",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-32,29,"المدثر 55","الإنسان 29، التكوير 28",strong_candidate,recommended_candidate,"فمن شاء",2,6,"",2,0.2,false
+29-33,29,"الإنسان 23","الطور 47، القلم 47",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-34,29,"المرسلات 6","الذاريات 4",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+29-35,29,"المرسلات 42","الطور 18، الحاقة 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-0,30,"النبأ 17","الأنعام 72، طه 101، النمل 86",weak,not_recommended_by_automatic_filter,"يوم",1,0,"",1,0.091,false
+30-1,30,"النبأ 34","مريم 61، الواقعة 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-2,30,"النازعات 15","طه 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-3,30,"النازعات 16","طه 42، طه 23",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-4,30,"النازعات 33","عبس 32",strong_candidate,recommended_candidate,"متعا لكم ولانعمكم",3,2,"ولانعمكم، متعا",3,1,false
+30-5,30,"النازعات 45","الأحقاف 34",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-6,30,"عبس 10","المدثر 53",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-7,30,"عبس 35","المعارج 11",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-8,30,"التكوير 28","المدثر 55، الإنسان 29",weak,not_recommended_by_automatic_filter,"شاء",1,0,"",1,0.143,false
+30-9,30,"الانشقاق 6","الحاقة 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-10,30,"الانشقاق 9","الحاقة 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-11,30,"الانشقاق 21","البروج 18",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-12,30,"الانشقاق 24","فصلت 7، التين 5",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-13,30,"التين 5","فصلت 7، الانشقاق 24",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false
+30-14,30,"القارعة 6","الحاقة 20",weak,not_recommended_by_automatic_filter,"",0,0,"",0,0,false

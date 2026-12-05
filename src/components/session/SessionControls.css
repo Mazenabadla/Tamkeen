@@ -1,0 +1,30 @@
+.session-controls {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+  direction: rtl;
+}
+
+.session-controls__message {
+  margin-bottom: 16px;
+  color: #666666;
+  line-height: 1.8;
+}
+
+.session-controls__buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 480px) {
+  .session-controls__buttons {
+    flex-direction: column;
+  }
+
+  .session-controls__buttons > * {
+    width: 100%;
+  }
+}

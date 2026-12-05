@@ -1,0 +1,53 @@
+
+.tamkeen-navigation {
+  width: 240px;
+  min-width: 240px;
+  padding: 24px 16px;
+  background: #ffffff;
+  border-left: 1px solid #e5e9e6;
+}
+
+.navigation-title {
+  margin-bottom: 18px;
+  padding: 0 12px;
+  color: #89958e;
+  font-size: 13px;
+}
+
+.navigation-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navigation-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #59675f;
+  text-align: right;
+  transition: background 0.2s ease;
+}
+
+.navigation-item:hover {
+  background: #f2f6f3;
+}
+
+.navigation-item.active {
+  background: #e8f0eb;
+  color: #173f35;
+  font-weight: bold;
+}
+
+.navigation-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  font-size: 20px;
+}

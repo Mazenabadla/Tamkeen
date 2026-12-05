@@ -1,0 +1,57 @@
+.session-progress {
+  width: 100%;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  direction: rtl;
+}
+
+.session-progress__info,
+.session-progress__details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.session-progress__info {
+  margin-bottom: 12px;
+  color: #333333;
+}
+
+.session-progress__info strong {
+  color: #237a57;
+  font-size: 15px;
+}
+
+.session-progress__track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  background: #eeeeee;
+  border-radius: 20px;
+}
+
+.session-progress__fill {
+  height: 100%;
+  background: #27845e;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.session-progress__details {
+  margin-top: 10px;
+  color: #777777;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .session-progress {
+    padding: 14px;
+  }
+
+  .session-progress__details {
+    font-size: 12px;
+  }
+}

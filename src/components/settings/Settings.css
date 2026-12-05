@@ -1,0 +1,59 @@
+.settings-page {
+  width: 100%;
+  direction: rtl;
+}
+
+.settings-page h2 {
+  margin: 0 0 8px;
+  color: #263b32;
+  font-size: 23px;
+}
+
+.settings-page__description {
+  margin: 0 0 22px;
+  color: #777;
+  line-height: 1.8;
+}
+
+.settings-page__group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settings-page__group h3 {
+  margin: 0;
+  color: #344b40;
+  font-size: 17px;
+}
+
+.settings-page__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #444;
+  cursor: pointer;
+}
+
+.settings-page__option input {
+  width: 18px;
+  height: 18px;
+  accent-color: #27845e;
+  cursor: pointer;
+}
+
+.settings-page__group select {
+  width: 100%;
+  max-width: 320px;
+  padding: 11px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+  font: inherit;
+}
+
+.settings-page__actions {
+  margin-top: 22px;
+}

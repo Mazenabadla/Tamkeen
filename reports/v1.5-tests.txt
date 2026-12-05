@@ -1,0 +1,21 @@
+syntax 39
+recall 10
+surah 10
+difference 10
+complete 10
+location 10
+order 10
+relative 10
+{ correct: true, errors: [] }
+{
+  correct: false,
+  errors: [
+    {
+      kind: 'استبدال / اختلاف كتابي محتمل',
+      actual: 'والضالين',
+      expected: 'ولا'
+    },
+    { kind: 'نقص', expected: 'الضالين' }
+  ]
+}
+references 3933 multi groups 45 training groups 92

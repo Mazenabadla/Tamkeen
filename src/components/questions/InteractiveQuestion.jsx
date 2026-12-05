@@ -1,0 +1,33 @@
+import {useState,useRef,useEffect} from 'react';
+import AyahDisplay from './AyahDisplay';
+import Button from '../common/Button';
+import {evaluateText} from '../../engine/evaluation';
+import {highlightFor} from '../../engine/questionEngine';
+import './InteractiveQuestion.css';
+export default function InteractiveQuestion({question:q,onAnswer,method='choice',multiple=false}){
+ const [answers,setAnswers]=useState({}),[checked,setChecked]=useState(false),[order,setOrder]=useState(()=>q.type==='order'?q.rows.map(a=>a.id):[]),[help,setHelp]=useState({}),[notice,setNotice]=useState('');const mic=useRef(null);
+ useEffect(()=>()=>mic.current?.abort(),[]);
+ const gap=['complete','difference'].includes(q.type), rows=gap?(multiple?q.rows:q.rows.slice(0,1)):q.rows||[q.ayah];
+ const put=(i,v)=>setAnswers(a=>({...a,[i]:v}));
+ const expected=i=>gap?rows[i].answer:q.type==='recall'?rows[i].surah:q.type==='relative'?String(q.correctAnswer):'';
+ const result=i=>gap?evaluateText(answers[i]||'',expected(i)):{correct:answers[i]===expected(i),errors:[]};
+ const selected=Object.keys(answers).filter(k=>answers[k]);
+ const setToggle=s=>put(s,!answers[s]);
+ const sorted=q.type==='order'?[...rows].sort((a,b)=>a.surahNumber-b.surahNumber||a.number-b.number):[];
+ const correctSet=q.correctSurahs||[];
+ const setMode=q.type==='surah'||q.type==='location';
+ const ready=q.type==='order'?order.length===rows.length:setMode?selected.length>0:rows.every((_,i)=>String(answers[i]||'').trim());
+ function submit(){if(checked||!ready)return;const correct=q.type==='order'?order.every((id,i)=>id===sorted[i].id):setMode?selected.length===correctSet.length&&correctSet.every(s=>answers[s]):rows.every((_,i)=>result(i).correct);setChecked(true);onAnswer({correct,rating:correct&&Object.keys(help).length?'assisted':undefined,questionId:q.id});}
+ function voice(i){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){setNotice('التعرف الصوتي غير متاح.');return;}try{mic.current?.abort();const r=new R();mic.current=r;r.lang='ar-SA';r.onresult=e=>put(i,e.results[0][0].transcript);r.onerror=()=>setNotice('تعذر التعرف على الصوت');r.start();}catch{setNotice('تعذر تشغيل الميكروفون');}}
+ const choice=(i,opts)=> <div className="iq-options">{opts.map(o=><button type="button" key={o.value} disabled={checked} className={checked&&o.value===expected(i)?'iq-correct':checked&&answers[i]===o.value?'iq-wrong':answers[i]===o.value?'iq-selected':''} onClick={()=>put(i,o.value)}>{o.label}</button>)}</div>;
+ const display=(a,ref=false)=> <AyahDisplay text={a.text} highlightedText={highlightFor(a,[q.ayah,...q.matches].filter(b=>b.id!==a.id))} surah={ref?a.surah:undefined} ayahNumber={ref?a.number:undefined}/>;
+ return <section className="iq" dir="rtl">
+ {gap&&<><p>أكمل اللفظ المختلف في الموضع المحدد.</p>{rows.map((r,i)=><div key={r.ayah.id} className="iq-row"><AyahDisplay text={checked?r.ayah.text:r.ayah.text.slice(0,r.start)+' … '+r.ayah.text.slice(r.end)} highlightedText={r.highlight} differenceRange={checked?[r.start,r.end]:undefined} surah={r.ayah.surah} ayahNumber={r.ayah.number}/>{method==='choice'?choice(i,r.options.map(v=>({value:v,label:v}))):<><textarea aria-label="الإجابة" maxLength={2000} disabled={checked} value={answers[i]||''} onChange={e=>put(i,e.target.value)}/>{method==='voice'&&<Button disabled={checked} onClick={()=>voice(i)}>إجابة صوتية تجريبية</Button>}{!checked&&<div className="iq-options">{['حرف','كلمة','كشف'].map((h,j)=><button key={h} onClick={()=>setHelp(p=>({...p,[i]:Math.max(p[i]||0,j+1)}))}>{h}</button>)}</div>}{help[i]&&!checked&&<p>{help[i]===1?r.answer.slice(0,1):help[i]===2?r.answer.split(' ')[0]:r.answer}</p>}</>}{checked&&<div className={result(i).correct?'iq-correct':'iq-wrong'}>{result(i).correct?'صحيح':'الإجابة الصحيحة: '+r.answer}{method!=='choice'&&result(i).errors.map((e,j)=><p key={j}>{e.kind}: {e.actual||'—'} ← {e.expected||'—'}</p>)}<AyahDisplay text={r.other.text} surah={r.other.surah} ayahNumber={r.other.number}/></div>}</div>)}</>}
+ {setMode&&<><p>{q.type==='surah'?'اختر جميع السور التي ورد فيها اللفظ المعروض':'اختر جميع السور التي وردت فيها الآية نفسها'}</p>{q.type==='surah'?<AyahDisplay text={q.phrase} highlightedText={q.phrase}/>:display(q.ayah)}<div className="iq-options">{q.options.map(s=><button key={s} disabled={checked} className={checked&&correctSet.includes(s)?'iq-correct':checked&&answers[s]?'iq-wrong':answers[s]?'iq-selected':''} onClick={()=>setToggle(s)}>{s}{checked&&correctSet.includes(s)&&!answers[s]?' — لم تخترها':''}</button>)}</div>{checked&&<><p>السور الصحيحة: {correctSet.join('، ')}</p>{(q.type==='surah'?q.matches:[q.ayah]).map(a=><div key={a.id}>{display(a,true)}</div>)}</>}</>}
+ {q.type==='recall'&&<><p>طابق كل آية مع سورتها.</p>{rows.map((a,i)=><div key={a.id}>{display(a,checked)}<select aria-label="السورة" disabled={checked} value={answers[i]||''} onChange={e=>put(i,e.target.value)}><option value="">اختر السورة</option>{q.options.map(s=><option key={s}>{s}</option>)}</select>{checked&&<p className={result(i).correct?'iq-correct':'iq-wrong'}>{a.surah}</p>}</div>)}</>}
+ {q.type==='relative'&&<><p>حدد ثلث السورة الذي وردت فيه الآية (بحسب عدد الآيات).</p><AyahDisplay text={q.ayah.text} surah={q.ayah.surah}/>{choice(0,['الثلث الأول','الثلث الأوسط','الثلث الأخير'].map((label,i)=>({label,value:String(i)})))}{checked&&<p>الآية {q.ayah.number} من {q.total}</p>}</>}
+ {q.type==='order'&&<><p>رتب الآيات حسب ورودها في المصحف.</p>{order.map((id,i)=>{const a=rows.find(v=>v.id===id);const move=j=>setOrder(old=>{const next=[...old];[next[i],next[j]]=[next[j],next[i]];return next;});return <div key={id} className="order-row" draggable={!checked} onDragStart={e=>e.dataTransfer.setData('text/plain',id)} onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();const j=order.indexOf(e.dataTransfer.getData('text/plain'));if(!checked&&j>=0)move(j);}}><span>{i+1}</span><div><AyahDisplay text={a.text}/>{checked&&<p className={i===sorted.indexOf(a)?'iq-correct':'iq-wrong'}>الترتيب الصحيح: {sorted.indexOf(a)+1} — {a.surah} {a.number}</p>}</div><div><button aria-label="صعود" disabled={checked||i===0} onClick={()=>move(i-1)}>↑</button><button aria-label="نزول" disabled={checked||i===order.length-1} onClick={()=>move(i+1)}>↓</button></div></div>;})}{checked&&<><h3>الترتيب الصحيح</h3>{sorted.map(a=><AyahDisplay key={a.id} text={a.text} surah={a.surah} ayahNumber={a.number}/>)}</>}</>}
+
+ {notice&&<p role="status">{notice}</p>}{!checked&&<Button disabled={!ready} onClick={submit}>تحقق من الإجابة</Button>}{checked&&!setMode&&q.type!=='order'&&<p>النتيجة: {rows.filter((_,i)=>result(i).correct).length} من {rows.length}</p>}
+ </section>;
+}

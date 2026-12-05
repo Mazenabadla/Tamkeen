@@ -1,0 +1,58 @@
+
+.answer-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answer-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid #e5ebe6;
+  border-radius: 11px;
+  background: #fff;
+  color: #35443c;
+  text-align: right;
+  transition: 0.2s ease;
+}
+
+.answer-option:hover:not(:disabled) {
+  border-color: #a9c3b1;
+  background: #f8faf8;
+}
+
+.answer-option.selected {
+  border-color: #537c68;
+  background: #edf4ef;
+}
+
+.answer-option.correct {
+  border-color: #31945a;
+  background: #e7f6ec;
+  color: #237a45;
+}
+
+.answer-option.incorrect {
+  border-color: #d94a4a;
+  background: #fcebea;
+  color: #b42318;
+}
+
+.answer-option:disabled {
+  cursor: default;
+}
+
+.answer-option-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1px solid #cbd5cd;
+  border-radius: 50%;
+  font-size: 13px;
+}

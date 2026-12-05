@@ -1,0 +1,55 @@
+.recent-sessions {
+  margin-top: 28px;
+  direction: rtl;
+}
+
+.recent-sessions h3 {
+  margin: 0 0 16px;
+  color: #344b40;
+  font-size: 18px;
+}
+
+.recent-sessions__list {
+  display: grid;
+  gap: 12px;
+}
+
+.recent-sessions__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.recent-sessions__item > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.recent-sessions__item strong {
+  color: #344b40;
+}
+
+.recent-sessions__item span {
+  color: #888;
+  font-size: 13px;
+}
+
+.recent-sessions__result {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.recent-sessions__result strong {
+  color: #27845e;
+  font-size: 20px;
+}
+
+.recent-sessions__empty {
+  margin: 0;
+  color: #777;
+  line-height: 1.8;
+}

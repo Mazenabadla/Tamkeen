@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-11-30T11:50:54.286Z",
+  "sourceFiles": {
+    "quran": "src/data/quran-uthmani.json",
+    "mutashabihat": "src/data/mutashabiha_data.json"
+  },
+  "method": {
+    "maxFrequencyThreshold": 10,
+    "minPhraseLength": 2,
+    "normalization": "إزالة التشكيل وعلامات الوقف والتطويل، وتوحيد أشكال الألف، مع إبقاء التاء المربوطة والهمزات الأخرى دون دمج.",
+    "importantLimitation": "التصنيف آلي استكشافي وليس حكمًا علميًا أو تفسيرًا لمعنى التشابه. يجب مراجعة المرشحات قبل اعتمادها في التدريب."
+  },
+  "totals": {
+    "quranAyahsIndexed": 6236,
+    "rawGroups": 1348,
+    "analyzedGroups": 1348,
+    "strongCandidates": 163,
+    "needsReview": 88,
+    "weakGroups": 1097,
+    "multiAyahLocations": 95,
+    "invalidLocations": 0,
+    "distinctWords": 14695,
+    "distinctPhrases": 245874
+  }
+}

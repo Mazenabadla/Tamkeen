@@ -1,0 +1,49 @@
+.statistics-overview {
+  width: 100%;
+  direction: rtl;
+}
+
+.statistics-overview h2 {
+  margin: 0 0 8px;
+  color: #263b32;
+  font-size: 23px;
+}
+
+.statistics-overview__description {
+  margin: 0 0 22px;
+  color: #777;
+  line-height: 1.8;
+}
+
+.statistics-overview__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statistics-overview__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 110px;
+  text-align: center;
+}
+
+.statistics-overview__card strong {
+  color: #27845e;
+  font-size: 27px;
+}
+
+.statistics-overview__card span {
+  color: #777;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .statistics-overview__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}

@@ -1,0 +1,58 @@
+.statistics-breakdown {
+  margin-top: 28px;
+  direction: rtl;
+}
+
+.statistics-breakdown h3 {
+  margin: 0 0 16px;
+  color: #344b40;
+  font-size: 18px;
+}
+
+.statistics-breakdown__list {
+  display: grid;
+  gap: 12px;
+}
+
+.statistics-breakdown__item {
+  width: 100%;
+}
+
+.statistics-breakdown__heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #344b40;
+}
+
+.statistics-breakdown__heading span {
+  color: #27845e;
+  font-weight: 700;
+}
+
+.statistics-breakdown__track {
+  height: 9px;
+  overflow: hidden;
+  background: #eeeeee;
+  border-radius: 20px;
+}
+
+.statistics-breakdown__fill {
+  height: 100%;
+  background: #27845e;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.statistics-breakdown__item p {
+  margin: 10px 0 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.statistics-breakdown__empty {
+  margin: 0;
+  color: #777;
+  line-height: 1.8;
+}

@@ -1,0 +1,47 @@
+
+.tamkeen-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.tamkeen-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tamkeen-button.primary {
+  background: #173f35;
+  color: #fff;
+}
+
+.tamkeen-button.primary:hover:not(:disabled) {
+  background: #245849;
+}
+
+.tamkeen-button.secondary {
+  background: #e8f0eb;
+  color: #173f35;
+}
+
+.tamkeen-button.secondary:hover:not(:disabled) {
+  background: #dce9e0;
+}
+
+.tamkeen-button.outline {
+  border-color: #d5dfd8;
+  background: #fff;
+  color: #35443c;
+}
+
+.tamkeen-button.danger {
+  background: #fcebea;
+  color: #b42318;
+}

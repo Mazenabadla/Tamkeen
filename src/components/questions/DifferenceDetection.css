@@ -1,0 +1,28 @@
+
+.difference-detection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.difference-ayahs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.difference-instruction {
+  margin: 0;
+  color: #59675f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.difference-feedback {
+  padding: 15px;
+  border-radius: 10px;
+  background: #edf4ef;
+  color: #315c48;
+  font-size: 14px;
+  line-height: 1.8;
+}

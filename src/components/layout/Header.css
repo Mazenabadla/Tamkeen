@@ -1,0 +1,65 @@
+
+.tamkeen-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 28px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e9e6;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #173f35;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.brand-text h1 {
+  margin: 0;
+  color: #173f35;
+  font-size: 24px;
+}
+
+.brand-text span {
+  display: block;
+  margin-top: 4px;
+  color: #7b8881;
+  font-size: 13px;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8f0eb;
+  color: #173f35;
+  font-weight: bold;
+}
+
+.user-name {
+  color: #35443c;
+  font-size: 14px;
+}

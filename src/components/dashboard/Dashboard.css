@@ -1,0 +1,29 @@
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.dashboard-heading h2 {
+  margin: 0 0 8px;
+  color: #173f35;
+  font-size: 25px;
+}
+
+.dashboard-heading p {
+  margin: 0;
+  color: #7b8881;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    gap: 18px;
+  }
+
+  .dashboard-heading h2 {
+    font-size: 21px;
+  }
+}

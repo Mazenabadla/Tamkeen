@@ -1,0 +1,74 @@
+
+.mutashabihat-practice {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.practice-instruction {
+  padding: 15px 18px;
+  border-radius: 10px;
+  background: #edf4ef;
+  color: #315c48;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.similar-ayahs-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.similar-ayahs-card h3,
+.recall-rating h3 {
+  margin: 0;
+  color: #173f35;
+  font-size: 17px;
+}
+
+.similar-ayah-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.similar-ayah-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e8f0eb;
+  color: #173f35;
+  font-weight: bold;
+}
+
+.similar-ayah-item p {
+  margin: 0 0 8px;
+  color: #35443c;
+  font-family: "Traditional Arabic", serif;
+  font-size: 23px;
+  line-height: 1.9;
+}
+
+.similar-ayah-item small {
+  color: #89958e;
+  font-size: 12px;
+}
+
+.recall-rating {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rating-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

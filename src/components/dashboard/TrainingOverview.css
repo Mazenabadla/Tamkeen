@@ -1,0 +1,51 @@
+
+.training-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.training-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.training-overview-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.training-mode-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #e8f0eb;
+  color: #173f35;
+  font-size: 23px;
+}
+
+.training-overview-card h4 {
+  margin: 0;
+  color: #263c32;
+  font-size: 16px;
+}
+
+.training-overview-card p {
+  min-height: 42px;
+  margin: 0;
+  color: #89958e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+  .training-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
