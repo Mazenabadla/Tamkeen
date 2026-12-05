@@ -1,0 +1,37 @@
+name: Import and verify Tamkeen v1.5.1
+on:
+  push:
+    branches: [v1.5.1-import]
+    paths: [tamkeen-v1.5.1.zip]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/v1.5.1-import'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify original archive and extract
+        run: |
+          set -eu
+          echo 'a890ac4741e84f90d83de9172ceb350fce80db2c205aee8e261a7249bdae2811  tamkeen-v1.5.1.zip' | sha256sum -c -
+          unzip -tq tamkeen-v1.5.1.zip
+          unzip -q tamkeen-v1.5.1.zip
+          node -e "if(require('./package.json').version !== '1.5.1') process.exit(1)"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Install and build
+        run: |
+          npm install --no-audit --no-fund
+          CI=false npm run build
+      - name: Save verified source to import branch
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -- index.html tamkeen-v1.5.1.zip
+          git add -- .gitignore package.json package-lock.json public src scripts reports README.md
+          git commit -m 'Import original Tamkeen v1.5.1 and verify production build'
+          git push origin HEAD:refs/heads/v1.5.1-import
