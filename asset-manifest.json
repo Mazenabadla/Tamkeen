@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Tamkeen/static/css/main.151a57be.css",
+    "main.js": "/Tamkeen/static/js/main.9e69c019.js",
+    "index.html": "/Tamkeen/index.html",
+    "main.151a57be.css.map": "/Tamkeen/static/css/main.151a57be.css.map",
+    "main.9e69c019.js.map": "/Tamkeen/static/js/main.9e69c019.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.151a57be.css",
+    "static/js/main.9e69c019.js"
+  ]
+}
